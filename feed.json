@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T16:59:25+00:00",
+ "generated_at": "2026-12-04T04:58:00+00:00",
  "tabs": [
   {
    "id": "israel",
@@ -54,6 +54,727 @@
  ],
  "articles": [
   {
+   "id": "d38c7463a3d5",
+   "tab": "israel",
+   "feed": "israel:0",
+   "title": "סוף מערכת הגשם לא נראה באופק: שלג יירד בחרמון - וזה מה שצפוי בסופ\"ש | התחזית המלאה",
+   "summary": "באשקלון כבר ירדו 105 מ\"מ מתחילת המערכת, השיא - בניצן, שם נמדדו 135 מ\"מ. הגשמים ימשיכו לרדת גם בסוף השבוע, חשש מהצפות בערים ומשיטפונות בנחלי המזרח. שלג יירד בחרמון, שיהיה סגור למבקרים | צפו במכ\"ם, זו התחזית המלאה",
+   "link": "https://www.ynet.co.il/news/article/skqdqmkl7g",
+   "source": "ynet",
+   "lang": "he",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/02/SJN5MNTk7g/SJN5MNTk7g_0_55_1280_721_0_medium.jpg",
+   "published": "2026-12-04T04:52:09+00:00",
+   "quiet": false,
+   "also": [],
+   "feeds": [
+    "israel:0"
+   ],
+   "important": false,
+   "multi": 1,
+   "ai_summary": "מערכת הגשם החורפית תימשך בסוף השבוע עם חשש מהצפות בערים ושלג בחרמון.",
+   "score": 3,
+   "top": 5,
+   "first_seen": "2026-12-04T04:58:00+00:00"
+  },
+  {
+   "id": "db390c3ff858",
+   "tab": "israel",
+   "feed": "israel:1",
+   "title": "יותר מ-100 מ\"מ ביומיים: הגשם יימשך, צפי להצפות ושלג בחרמון | התחזית",
+   "summary": "לתחזית מזג האוויר המלאה לחצו כאן",
+   "link": "https://www.walla.co.il/news/breaking-news/383964501",
+   "source": "וואלה",
+   "lang": "he",
+   "image": "https://img.wcdn.co.il/3/7/5/1/3751628-46.jpg",
+   "published": "2026-12-04T04:20:20+00:00",
+   "quiet": false,
+   "also": [],
+   "feeds": [
+    "israel:1"
+   ],
+   "important": false,
+   "multi": 1,
+   "ai_summary": "הגשמים הכבדים יימשכו בסוף השבוע עם חשש להצפות ושלג ראשון בחרמון.",
+   "score": 3,
+   "first_seen": "2026-12-04T04:58:00+00:00"
+  },
+  {
+   "id": "f7637fb563a9",
+   "tab": "israel",
+   "feed": "israel:0",
+   "title": "האיש שמטיל אימה על תושבי הרצליה: \"אירוע שצריך לטפל בו ברמת המדינה\"",
+   "summary": "שורה של תקיפות ונזקים בעשרות אלפי שקלים מיוחסים לגבר שמתמודד עם מצב נפשי לא יציב, נעצר שוב ושוב, נבדק או מאושפז - אך בכל פעם מחדש חוזר לבסוף לרחובות. כך הפך סיפורו של ש' למראה של אתגר מערכתי רחב, שבו המשטרה, העירייה, בתי המשפט ובריאות הנפש מחפשים איזון בין חמלה לביטחון הציבור",
+   "link": "https://www.ynet.co.il/news/article/skkxbp01xe",
+   "source": "ynet",
+   "lang": "he",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/03/r1Na3Eylmx/r1Na3Eylmx_0_0_850_479_0_medium.jpg",
+   "published": "2026-12-04T04:00:00+00:00",
+   "quiet": false,
+   "also": [],
+   "feeds": [
+    "israel:0"
+   ],
+   "important": false,
+   "multi": 1,
+   "ai_summary": "תושבים בהרצליה מתלוננים על אדם המעורער בנפשו שמבצע שורת תקיפות ומשוחרר שוב ושוב.",
+   "score": 2,
+   "first_seen": "2026-12-04T04:58:00+00:00"
+  },
+  {
+   "id": "c47b259e7a57",
+   "tab": "israel",
+   "feed": "israel:1",
+   "title": "גבר כבן 25 נפצע קשה בחורה",
+   "summary": "גבר כבן 25 נפצע הלילה (שישי) באורח קשה בחורה שבנגב. צוות מד\"א העניק לו טיפול רפואי מציל חיים בזירה, ופינה אותו לבית החולים סורוקה בבאר שבע כשהוא מעורפל הכרה וסובל מפציעות חודרות.",
+   "link": "https://www.walla.co.il/news/breaking-news/383964493",
+   "source": "וואלה",
+   "lang": "he",
+   "image": "https://img.wcdn.co.il/3/7/5/1/3751628-46.jpg",
+   "published": "2026-12-03T23:20:00+00:00",
+   "quiet": false,
+   "also": [],
+   "feeds": [
+    "israel:1"
+   ],
+   "important": false,
+   "multi": 1,
+   "ai_summary": "צעיר כבן 25 נפצע קשה באירוע אלימות ביישוב חורה שבנגב ופונה לבית החולים סורוקה.",
+   "score": 2,
+   "first_seen": "2026-12-04T04:58:00+00:00"
+  },
+  {
+   "id": "f4f380319587",
+   "tab": "israel",
+   "feed": "israel:1",
+   "title": "טראמפ עדיין מגבה את מנכ\"ל אנבידיה, אך מסייג: \"אני יכול לשנות את דעתי\"",
+   "summary": "נשיא ארצות הברית דונלד טראמפ אמר אתמול (חמישי) בריאיון לניו יורק טיימס כי הוא עדיין סבור שג׳נסן הואנג צריך להוביל את אנבידיה, אך הבהיר כי חברי הקונגרס הרפובליקנים חופשיים לבדוק את התנהלותו ואת התנהלות החברה. טראמפ, שפעל להחזרתו של הואנג לתפקיד, אמר כי טרם צפה ברוב השימוע בסנאט וכי עמדתו עשויה להשתנות אם יתגלו פרטים חדשים. ״אני רוצה שכל האמת תצא לאור״, אמר.",
+   "link": "https://www.walla.co.il/news/breaking-news/383964490",
+   "source": "וואלה",
+   "lang": "he",
+   "image": "https://img.wcdn.co.il/3/7/5/1/3751628-46.jpg",
+   "published": "2026-12-03T22:03:41+00:00",
+   "quiet": false,
+   "also": [],
+   "feeds": [
+    "israel:1"
+   ],
+   "important": false,
+   "multi": 1,
+   "ai_summary": "טראמפ התבטא בעניין עתידו של מנכ״ל אנבידיה ברקע חקירות הקונגרס על קשרים לסין.",
+   "score": 3,
+   "first_seen": "2026-12-04T04:58:00+00:00"
+  },
+  {
+   "id": "b8d3161ac15d",
+   "tab": "world",
+   "feed": "world:3",
+   "title": "Jensen Huang accused of having ‘sold out’ US during tense Senate hearing",
+   "summary": "The Nvidia CEO was pressed over reports of the company's chips being diverted to China and what he know about Alice Huang, the suspected Chinese spy.",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdm1BeFJjSkYzQWdKSEhJc0JsRUhDczFuQjRfelR4anU5VnhZSUROeVFJdnBsTXExU0EzcXdvVXZhUHFJc2FRdnAweXhtMWd0STFEa3A3MHowNjZIa0IweVl0WmxfakFfOGZEam12c29HeGZYYWQ3UFJBXzN0ZDVvUm9OSFhaZk90bjNIai1DSQ?oc=5",
+   "source": "The Guardian",
+   "lang": "en",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6c0/live/5d262880-ef50-11f1-8981-7532b4bad465.jpg",
+   "published": "2026-12-03T10:00:00+00:00",
+   "quiet": false,
+   "also": [
+    "BBC"
+   ],
+   "feeds": [
+    "world:3",
+    "world:0"
+   ],
+   "important": false,
+   "multi": 2,
+   "ai_summary": "מנכ״ל אנבידיה נחקר בסנאט האמריקני בחשד להעברת שבבים רגישים לסין.",
+   "score": 3,
+   "first_seen": "2026-12-04T04:58:00+00:00"
+  },
+  {
+   "id": "79520cdcc4c2",
+   "tab": "world",
+   "feed": "world:0",
+   "title": "Number of billionaires hits record high, banking giant says",
+   "summary": "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS.",
+   "link": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "lang": "en",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13f2/live/8c8ff0b0-ef7d-11f1-9a02-21b7fa3f7630.jpg",
+   "published": "2026-12-04T01:51:56+00:00",
+   "quiet": false,
+   "also": [],
+   "feeds": [
+    "world:0"
+   ],
+   "important": false,
+   "multi": 1,
+   "ai_summary": "דוח של בנק UBS קובע שמספר המיליארדרים בעולם והונם הכולל הגיעו לשיא היסטורי.",
+   "score": 3,
+   "first_seen": "2026-12-04T04:58:00+00:00"
+  },
+  {
+   "id": "5b8fcadf56a9",
+   "tab": "world",
+   "feed": "world:3",
+   "title": "Russia summons UK and French ambassadors over dubious ‘transcript’ of supposed plot to extend Ukraine war",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeEJPaXd3SE9pYWJndGliVkZ5ZFRGeEpVV1BTeE1wdTVodzVDYVZjeGZXZDU4ckpyVXowbnNqOFVCOWFTVnJnOEpvaHJ2dldTNkpLdzA5OGZtZjNqRW5oWG9Nb0Z4OW1QRHRFWlByeUlRSDFKVUJKcGpRdEFhX3BMU21ULXJYaGJs?oc=5",
+   "source": "The Guardian",
+   "lang": "en",
+   "image": "",
+   "published": "2026-12-04T01:24:00+00:00",
+   "quiet": false,
+   "also": [],
+   "feeds": [
+    "world:3"
+   ],
+   "important": false,
+   "multi": 1,
+   "ai_summary": "רוסיה זימנה את שגרירי בריטניה וצרפת לשיחת נזיפה בטענה למזימה להארכת המלחמה באוקראינה.",
+   "score": 3,
+   "first_seen": "2026-12-04T04:58:00+00:00"
+  },
+  {
+   "id": "997f5101faf2",
+   "tab": "world",
+   "feed": "world:1",
+   "title": "בניגוד לטראמפ: המסר של רוביו לבכירי נאט\"ו מאחורי דלתיים סגורות",
+   "summary": "מזכיר המדינה האמריקני מרקו רוביו אמר לבכירים בנאט\"ו כי רוסיה אינה רצינית בכוונותיה להגיע להסכם שלום באוקראינה - כך דיווח היום (חמישי) ה\"וול סטריט ג'ורנל\", מפי גורמים שעודכנו בתוכן השיחות. הדברים עומדים בסתירה לעמדה שהציגו נשיא ארצות הברית דונלד טראמפ ושליחיו, ומספקים את אחת העדויות המובהקות ביותר עד כה לחילוקי הדעות בצמרת הממשל האמריקני בנוגע לכוונותיו של נשיא רוסיה ולדימיר פוטין.",
+   "link": "https://www.walla.co.il/news/world/383964485",
+   "source": "וואלה עולם",
+   "lang": "he",
+   "image": "https://img.wcdn.co.il/4/0/8/7/4087363-46.jpg",
+   "published": "2026-12-03T19:06:38+00:00",
+   "quiet": false,
+   "also": [],
+   "feeds": [
+    "world:1"
+   ],
+   "important": false,
+   "multi": 1,
+   "ai_summary": "מזכיר המדינה האמריקני מרקו רוביו אמר לנאט״ו כי רוסיה אינה רצינית במשא ומתן לשלום.",
+   "score": 3,
+   "first_seen": "2026-12-04T04:58:00+00:00",
+   "image_tried": true
+  },
+  {
+   "id": "0b87e9f0f71a",
+   "tab": "world",
+   "feed": "world:1",
+   "title": "אוסטרליה מזהירה מפיגועים נגד יהודים בחנוכה: חשש למתקפות חיקוי של הטבח בבונדי",
+   "summary": "שירות הביון הפנימי של אוסטרליה, ASIO, הזהיר היום (חמישי) את הקהילות היהודיות במדינה מפני סיכון מוגבר לפיגועי טרור אנטישמיים בשבועות הקרובים, ובמיוחד מפני פיגועי חיקוי של הטבח בחוף בונדי בסידני. ההתרעה נמסרה לקראת חג החנוכה, יום השנה הראשון לפיגוע הרצחני שבו נרצחו 15 בני אדם, והפרסום הצפוי של דוח ועדת החקירה הממלכתית בנושא האנטישמיות והלכידות החברתית באוסטרליה.",
+   "link": "https://www.walla.co.il/news/world/383964482",
+   "source": "וואלה עולם",
+   "lang": "he",
+   "image": "https://img.wcdn.co.il/3/8/1/2/3812387-46.jpg",
+   "published": "2026-12-03T18:13:05+00:00",
+   "quiet": false,
+   "also": [],
+   "feeds": [
+    "world:1"
+   ],
+   "important": false,
+   "multi": 1,
+   "ai_summary": "שירות הביון האוסטרלי מזהיר מפני התגברות איומי טרור נגד מטרות יהודיות לקראת חנוכה.",
+   "score": 3,
+   "first_seen": "2026-12-04T04:58:00+00:00",
+   "image_tried": true
+  },
+  {
+   "id": "04d3737c488a",
+   "tab": "world",
+   "feed": "world:2",
+   "title": "החשש בלבנון מהסלמת מחאות חיזבאללה: \"המשך המשחק ברחוב עלול להוביל לאובדן שליטה\"",
+   "summary": "לילה שני של מהומות בביירות, ובחיזבאללה מאותתים כי המחאה תימשך עד שהממשלה תחזור בה מהחלטתה • בעיתון המזוהה עם הארגון מדברים על אפשרות של מרי אזרחי ושיתוק הבירה • במקביל, מסתמנים סדקים בתיאום בין חיזבאללה לבעל בריתו נביה ברי",
+   "link": "https://www.mako.co.il/news-world/2026_q4/Article-1f36e8fee4c32a1032.htm",
+   "source": "N12 עולם",
+   "lang": "he",
+   "image": "https://img.mako.co.il/2026/12/01/5798493969351119286_autoOrient_a.jpg",
+   "published": "2026-12-03T17:30:00+00:00",
+   "quiet": false,
+   "also": [],
+   "feeds": [
+    "world:2"
+   ],
+   "important": false,
+   "multi": 1,
+   "ai_summary": "חשש בלבנון מהסלמת מהומות חיזבאללה בביירות על רקע מחלוקות עם הממשלה.",
+   "score": 3,
+   "first_seen": "2026-12-04T04:58:00+00:00"
+  },
+  {
+   "id": "43c6e4302708",
+   "tab": "world",
+   "feed": "world:2",
+   "title": "\"41 מיליון תיירים בסכנה\": תעשיית התעופה באירופה דורשת לעצור את הבדיקות הביומטריות",
+   "summary": "תורי הענק שנרשמים בנמלי התעופה באירופה מאז כניסתן של הבדיקות הביומטריות החדשות (EES) מובילים לאזהרה חריגה מצד יותר מ-80 ארגוני תיירות ומאות נמלי תעופה. לקראת עומסי החורף ואכיפה מחמירה שצפויה בינואר 2027, מזהירים בכירי הענף מפגיעה של 45.4 מיליארד דולר ואובדן של עד 41 מיליון תיירים, ודורשים מבריסל לאפשר הקפאה זמנית של הסריקות",
+   "link": "https://www.mako.co.il/news-world/2026_q4/Article-cdcb784161c32a1026.htm",
+   "source": "N12 עולם",
+   "lang": "he",
+   "image": "https://img.mako.co.il/2026/09/29/shutterstock_2215663763_re_autoOrient_a.jpg",
+   "published": "2026-12-03T13:32:00+00:00",
+   "quiet": false,
+   "also": [],
+   "feeds": [
+    "world:2"
+   ],
+   "important": false,
+   "multi": 1,
+   "ai_summary": "תעשיית התעופה באירופה מתריעה משיבושים חמורים ועומסים בגלל בדיקות ביומטריות חדשות בנמלי התעופה.",
+   "score": 3,
+   "first_seen": "2026-12-04T04:58:00+00:00"
+  },
+  {
+   "id": "f78400ab760e",
+   "tab": "trump",
+   "feed": "trump:4",
+   "title": "טראמפ בדרך להפוך לבעל מניות בענקיות הבינה המלאכותית?",
+   "summary": "בבנק השווייצרי יוליוס בר העריכו כי ממשל טראמפ עשוי לרכוש אחזקות בחברות בינה מלאכותית אמריקאיות ולהעמיק את מעורבותו בתעשייה, כחלק מהמאבק מול סין. למרות המתיחות בין המעצמות, בבנק שמרו על תחזית חיובית לע ...",
+   "link": "https://www.ice.co.il/finance/news/article/1140083",
+   "source": "ice (אייס)",
+   "lang": "he",
+   "image": "https://www.bing.com/th?id=ONUT.V5zQJBM4wQhzD1xcV-Le3Q&pid=News&w=700&h=394&c=7",
+   "published": "2026-12-03T14:02:00+00:00",
+   "quiet": false,
+   "also": [],
+   "feeds": [
+    "trump:4"
+   ],
+   "important": false,
+   "multi": 1,
+   "ai_summary": "בנק יוליוס בר מעריך כי ממשל טראמפ עשוי להשקיע בחברות בינה מלאכותית כחלק מהתחרות הטכנולוגית מול סין.",
+   "score": 3,
+   "first_seen": "2026-12-04T04:58:00+00:00"
+  },
+  {
+   "id": "1aeb916bef94",
+   "tab": "economy",
+   "feed": "economy:0",
+   "title": "החל מ-135 אלף שקל: הרכב החדש שיהפוך ללהיט מכירות",
+   "summary": "הדולפין G החדשה של BYD היא פלאג־אין קטנה אך מרווחת עם טווח של עד 105 ק\"מ על חשמל ומחיר של עירונית בנזין בסיסית • ככה נראית מכונית סינית שמדירה שינה מהיצרנים האירופים",
+   "link": "https://www.globes.co.il/news/article.aspx?did=1001566248#utm_source=RSS",
+   "source": "גלובס",
+   "lang": "he",
+   "image": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1796306671/byd_dolphin_g_izqvzl.jpg",
+   "published": "2026-12-04T04:48:00+00:00",
+   "quiet": false,
+   "also": [],
+   "feeds": [
+    "economy:0"
+   ],
+   "important": false,
+   "multi": 1,
+   "ai_summary": "דגם הפלאג-אין החדש של BYD מושק במחיר של כ-135 אלף שקלים וצפוי לאתגר את יצרניות הרכב האירופיות.",
+   "score": 3,
+   "first_seen": "2026-12-04T04:58:00+00:00"
+  },
+  {
+   "id": "0f33d47902df",
+   "tab": "economy",
+   "feed": "economy:0",
+   "title": "\"ככה לא נראית חברה שמגיעה לבורסה\": איך קרפור הפכה מהבטחה קמעונאית להנפקה מדשדשת?",
+   "summary": "לפני שלוש שנים הגיעה לישראל רשת הקמעונאות הגדולה באירופה עם הבטחות גדולות: לשבש את השוק המקומי, לחולל תחרות ולהציף ערך לבעלי המניות • אלא שבמקום הצלחה נוצצת, קרפור התקשתה להתרומם לאורך השנים. בימים אלו היא בדרך להנפקה בבורסה בשווי צנוע, אך גם המהלך הזה נתקל בקשיים, ובשוק תוהים האם היא בשלה: \"צריך בעלים שמכירים כל מדף\" • מנגד, בחברה משדרים ביטחון בנוגע להנפקה",
+   "link": "https://www.globes.co.il/news/article.aspx?did=1001566268#utm_source=RSS",
+   "source": "גלובס",
+   "lang": "he",
+   "image": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1796306713/shutterstock_2070879152_jw0svt.jpg",
+   "published": "2026-12-04T04:45:00+00:00",
+   "quiet": false,
+   "also": [],
+   "feeds": [
+    "economy:0"
+   ],
+   "important": false,
+   "multi": 1,
+   "ai_summary": "רשת קרפור מתקשה לקראת הנפקה בבורסה בישראל על רקע אתגרים בהשגת רווחיות ושיבוש שוק המזון.",
+   "score": 3,
+   "first_seen": "2026-12-04T04:58:00+00:00"
+  },
+  {
+   "id": "206ef5d15dad",
+   "tab": "economy",
+   "feed": "economy:0",
+   "title": "אקזיט סייבר: זניטי מתל אביב נמכרת ב-900 מיליון דולר",
+   "summary": "חברת הסייבר מתל אביב, שהוקמה לפני חמש שנים וגייסה לפי שווי של 500 מיליון דולר בלבד באוגוסט האחרון, נמכרת בעסקה שמכפילה כמעט את שוויה בתוך פחות מארבעה חודשים • המייסדים בן קליגר ומיכאל ברגורי צפויים לקבל כ-100 מיליון דולר כל אחד במזומן ובמניות • קרן ורטקס עשויה לרשום תשואה של פי 20–30 על השקעתה",
+   "link": "https://www.globes.co.il/news/article.aspx?did=1001566339#utm_source=RSS",
+   "source": "גלובס",
+   "lang": "he",
+   "image": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1744201667/Digital/16204/photos/Zenity_-_800x392_odjjqx.jpg",
+   "published": "2026-12-04T04:41:00+00:00",
+   "quiet": false,
+   "also": [],
+   "feeds": [
+    "economy:0"
+   ],
+   "important": false,
+   "multi": 1,
+   "ai_summary": "חברת אבטחת המידע הישראלית זניטי נמכרת בכ-900 מיליון דולר, חודשים ספורים לאחר גיוס לפי שווי נמוך בהרבה.",
+   "score": 4,
+   "top": 1,
+   "first_seen": "2026-12-04T04:58:00+00:00"
+  },
+  {
+   "id": "736401d9c017",
+   "tab": "economy",
+   "feed": "economy:1",
+   "title": "זה שוב אנחנו: איך כוכבי הניינטיז הפכו ללהיטי הקמפיינים?",
+   "summary": "נוסטלגיה, דמויות מוכרות לכל הגילאים ובעיקר – רצון לכוון לכיס של דור ההורים. רוס מחברים, הילד משכחו אותי בבית ואפילו פמלה אנדרסון שממש לא נראית כבר כמו המצילה בבגד הים האדום, חזרו למסך עם קמפיינים מושקעים לחגים בארה\"ב: \"הדור של הניינטיז הוא זה שמחזיק את כרטיס האשראי ורוב החלטות הקנייה המשמעותיות עוברות דרכו, ולכן חלק מהפרסומות מכוונות בדיוק אליו\"",
+   "link": "https://www.ynet.co.il/economy/article/rkial72jxe",
+   "source": "ynet כלכלה",
+   "lang": "he",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/01/r1kPKe3JQe/r1kPKe3JQe_275_17_685_386_0_medium.jpg",
+   "published": "2026-12-04T04:00:00+00:00",
+   "quiet": false,
+   "also": [],
+   "feeds": [
+    "economy:1"
+   ],
+   "important": false,
+   "multi": 1,
+   "ai_summary": "מפרסמים בארה״ב מגייסים כוכבי שנות התשעים לפרסומות כדי לקלוע לטעמו של דור ההורים בעל כוח הקנייה.",
+   "score": 2,
+   "first_seen": "2026-12-04T04:58:00+00:00"
+  },
+  {
+   "id": "ac1349f7e570",
+   "tab": "economy",
+   "feed": "economy:1",
+   "title": "אל תפספסו את הרכבת: כך תנצלו את הטבות מס סוף השנה עד השקל האחרון",
+   "summary": "מדריך מעשי לשכירים, עצמאים ובעלי חברות למיצוי ההטבות וההחזרים המגיעים להם",
+   "link": "https://www.ynet.co.il/economy/article/sy32ki2cme",
+   "source": "ynet כלכלה",
+   "lang": "he",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/19/Bkg2uJUnCGx/Bkg2uJUnCGx_55_0_1451_817_0_medium.jpg",
+   "published": "2026-12-04T04:00:00+00:00",
+   "quiet": false,
+   "also": [],
+   "feeds": [
+    "economy:1"
+   ],
+   "important": false,
+   "multi": 1,
+   "ai_summary": "מדריך לקראת תום שנת המס מסביר כיצד שכירים ועצמאים יכולים למצות את הטבות המס וההחזרים המגיעים להם.",
+   "score": 3,
+   "first_seen": "2026-12-04T04:58:00+00:00"
+  },
+  {
+   "id": "475a11738405",
+   "tab": "tech",
+   "feed": "tech:1",
+   "title": "כך גייסו החברים מקורס חובלים את ראש המוסד לשעבר יוסי כהן",
+   "summary": "הסיפור שלהם יוצא דופן בהייטק: הם שירתו יחד בקורס חובלים, הפכו עם השנים לפרופסורים ולאנשי עסקים ונפגשו שוב באמצע החיים לאתגר מורכב לא פחות • חמשת החברים מהצבא הקימו את הסטארט-אפ \"קוונטום Xלאבס\", גייסו את ראש המוסד לשעבר יוסי כהן, ויצאו לכבוש את אחד התחומים הלוהטים והמורכבים בעולם הטכנולוגיה • התוכנית: לפתח מחשב קוונטי ומערכות ניווט והצפנה מהדור הבא • בראיון הם מספרים שדבר אחד חשוב להם יותר מהכסף: ל",
+   "link": "https://www.ynet.co.il/digital/article/yokra14976035",
+   "source": "ynet דיגיטל",
+   "lang": "he",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/02/BJtYR0ayQx/BJtYR0ayQx_0_294_3000_1689_0_medium.jpg",
+   "published": "2026-12-03T22:00:00+00:00",
+   "quiet": false,
+   "also": [],
+   "feeds": [
+    "tech:1"
+   ],
+   "important": false,
+   "multi": 1,
+   "ai_summary": "חמישה יוצאי קורס חובלים הקימו סטארט-אפ בתחום המחשוב הקוונטי וגייסו לשורותיו את ראש המוסד לשעבר יוסי כהן.",
+   "score": 3,
+   "first_seen": "2026-12-04T04:58:00+00:00"
+  },
+  {
+   "id": "f08b45be0aca",
+   "tab": "tech",
+   "feed": "tech:0",
+   "title": "ענקית הדיפנס-טק Anduril פותחת משרדים בישראל",
+   "summary": "זה זמן מה שישנם דיווחים על כך שחברת הדיפנס-טק האמריקאית Anduril, שהוקמה על ידי ילד הפלא פאלמר לאקי (שהקים ומכר את Oculus למטא), רוצה נוכחות ישראלית. בעבר אף דווח כי לאקי נפגש עם ראש הממשלה נתניהו בצעד שנראה כמו שלב משמעותי לקראת הקמת נוכחות באזור. היום (ה') כבר קיבלנו לכך אישור רשמי. להכות שורשים בישראל […] The post ענקית הדיפנס-טק Anduril פותחת משרדים בישראל appeared first on גיקטיים .",
+   "link": "https://www.geektime.co.il/anduril-opening-israeli-office/",
+   "source": "גיקטיים",
+   "lang": "he",
+   "image": "https://cdn.geektime.co.il/wp-content/uploads/2026/12/anduril-president-matthew-steckman-1024x682.jpeg",
+   "published": "2026-12-03T14:57:18+00:00",
+   "quiet": false,
+   "also": [],
+   "feeds": [
+    "tech:0"
+   ],
+   "important": false,
+   "multi": 1,
+   "ai_summary": "ענקית הטכנולוגיה הביטחונית האמריקאית אנדוריל פותחת רשמית משרדים ופעילות בישראל.",
+   "score": 4,
+   "top": 2,
+   "first_seen": "2026-12-04T04:58:00+00:00"
+  },
+  {
+   "id": "cc3a450c5552",
+   "tab": "science",
+   "feed": "science:0",
+   "title": "Ex-Nasa contractor stole moon rover wheel to sell on Facebook",
+   "summary": "A former Nasa contractor could face ten years in prison for attempting to sell the wheel online for $2,000.",
+   "link": "https://www.bbc.co.uk/news/articles/c6rmgld3l4p1o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "lang": "en",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6af1/live/ef866250-ef80-11f1-b7f6-5b8b6009a638.jpg",
+   "published": "2026-12-04T01:41:14+00:00",
+   "quiet": false,
+   "also": [],
+   "feeds": [
+    "science:0"
+   ],
+   "important": false,
+   "multi": 1,
+   "ai_summary": "עובד קבלן לשעבר בנאס״א עומד בפני מאסר לאחר שגנב גלגל של רכב חלל וניסה למכור אותו בפייסבוק.",
+   "score": 3,
+   "first_seen": "2026-12-04T04:58:00+00:00"
+  },
+  {
+   "id": "b6b7a4fce9ca",
+   "tab": "science",
+   "feed": "science:0",
+   "title": "How 2026 became one of the most extraordinary weather years on record",
+   "summary": "From severe storms, drought, wildfires and extreme summer heatwaves, 2026 has seen some remarkable weather conditions, as Simon King explains",
+   "link": "https://www.bbc.co.uk/weather/articles/ck4gn6504462o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "lang": "en",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a55/live/d8b92b60-ef1d-11f1-99a1-253766e7ad8b.jpg",
+   "published": "2026-12-04T00:56:00+00:00",
+   "quiet": false,
+   "also": [],
+   "feeds": [
+    "science:0"
+   ],
+   "important": false,
+   "multi": 1,
+   "ai_summary": "סקירה מדעית של אירועי מזג האוויר הקיצוניים ברחבי העולם ששברו שיאים היסטוריים בשנה החולפת.",
+   "score": 3,
+   "first_seen": "2026-12-04T04:58:00+00:00"
+  },
+  {
+   "id": "dd7f18e8f1c1",
+   "tab": "science",
+   "feed": "science:0",
+   "title": "BBC Inside Science",
+   "summary": "Europe’s Gaia space telescope delivers the greatest map of the milky way ever made.",
+   "link": "https://www.bbc.co.uk/sounds/play/w3ct978p?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "lang": "en",
+   "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0m1ww2j.jpg",
+   "published": "2026-12-03T21:00:00+00:00",
+   "quiet": false,
+   "also": [],
+   "feeds": [
+    "science:0"
+   ],
+   "important": false,
+   "multi": 1,
+   "ai_summary": "טלסקופ החלל האירופי גאיה הפיק את מפת שביל החלב המדויקת והמקיפה ביותר שנוצרה אי פעם.",
+   "score": 4,
+   "top": 3,
+   "first_seen": "2026-12-04T04:58:00+00:00"
+  },
+  {
+   "id": "38ee779c41d2",
+   "tab": "science",
+   "feed": "science:2",
+   "title": "Scientists Discover the Brain Has a Hidden Defense Against Cancer",
+   "summary": "The same brain activity that helps neurons communicate may also determine how quickly certain brain tumors grow. While previous research has shown that electrical and chemical signals from neurons can ...",
+   "link": "https://scitechdaily.com/scientists-discover-the-brain-has-a-hidden-defense-against-cancer/",
+   "source": "SciTechDaily",
+   "lang": "en",
+   "image": "https://www.bing.com/th?id=ONUT.f55FlESHTA3ml3HQZwDbfA&pid=News&w=700&h=394&c=7",
+   "published": "2026-12-01T09:26:00+00:00",
+   "quiet": false,
+   "also": [],
+   "feeds": [
+    "science:2"
+   ],
+   "important": false,
+   "multi": 1,
+   "ai_summary": "מחקר חדש מצא מנגנון הגנה טבעי במוח שעשוי לסייע בבלימת התפתחותם של גידולים סרטניים.",
+   "score": 4,
+   "top": 4,
+   "first_seen": "2026-12-04T04:58:00+00:00"
+  },
+  {
+   "id": "2fe20348cc99",
+   "tab": "health",
+   "feed": "health:0",
+   "title": "19 תוצאות תקינות וכוכבית אדומה אחת: מה באמת עושים עם החריגה בבדיקת הדם",
+   "summary": "תוצאה מחוץ לטווח אינה בהכרח סימן לבעיה, ובחלק מהמקרים דווקא ערך תקין הוא שמצדיק בירור. מה אומרים עשרה מדדים נפוצים בבדיקות הדם, מתי תוצאה מחייבת פנייה מיידית, ואיך אימון, צום ותוסף לשיער עלולים לשבש את המדידה. פרופ' אמיר שלומאי מבילינסון: \"צריך לראות את המגמה, ולא רק בדיקה חד-פעמית\"",
+   "link": "https://www.ynet.co.il/health/article/by7zkrhkmg",
+   "source": "ynet בריאות",
+   "lang": "he",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/02/SJuOhST1me/SJuOhST1me_0_0_1672_941_0_medium.jpg",
+   "published": "2026-12-04T04:00:00+00:00",
+   "quiet": false,
+   "also": [],
+   "feeds": [
+    "health:0"
+   ],
+   "important": false,
+   "multi": 1,
+   "ai_summary": "מומחים מסבירים מתי חריגה בבדיקות דם דורשת בירור רפואי דחוף ומתי היא חסרת משמעות.",
+   "score": 3,
+   "first_seen": "2026-12-04T04:58:00+00:00"
+  },
+  {
+   "id": "809e23c7c02c",
+   "tab": "health",
+   "feed": "health:1",
+   "title": "בין טילים בליסטיים למחאות בטהרן: איראן מאיימת מתמיד - וחלון ההזדמנויות מצטמצם | תרחישי התקיפה",
+   "summary": "אגף המודיעין יציג היום לשר הביטחון ישראל כ\"ץ הערכת מצב מקיפה על הזרמים המדיניים והכלכליים, וההשפעות הישירות והעקיפות של הסנקציות האמריקניות על המשטר. לדברי גורם ביטחוני, המשטר והציבור באיראן פועלים כעת מתוך \"סתגלנות\" למציאות הכלכלית המורכבת, אך תהליך כזה עלול להגיע לנקודת תפנית מסוכנת: מצב שבו בטהרן יעריכו כי הדרך היחידה לפרוץ את המצור הכלכלי והצבאי היא באמצעות פעולה צבאית רחבה.",
+   "link": "https://www.walla.co.il/news/israel/383964355",
+   "source": "וואלה בריאות",
+   "lang": "he",
+   "image": "https://img.wcdn.co.il/4/0/2/9/4029009-46.jpg",
+   "published": "2026-12-04T03:51:02+00:00",
+   "quiet": false,
+   "also": [],
+   "feeds": [
+    "health:1"
+   ],
+   "important": false,
+   "multi": 1,
+   "ai_summary": "הערכת מודיעין מעריכה כי הלחץ הכלכלי על איראן עשוי לדחוף את המשטר לתפנית תוקפנית.",
+   "score": 3,
+   "first_seen": "2026-12-04T04:58:00+00:00",
+   "image_tried": true
+  },
+  {
+   "id": "16ecf6999be7",
+   "tab": "culture",
+   "feed": "culture:0",
+   "title": "90 להולדת א\"ב יהושע: מנחם פרי חוזר אל הסיפורים המוקדמים",
+   "summary": "במלאת 90 שנה להולדתו של א\"ב יהושע, מנחם פרי מכנס מחדש את סיפוריו המוקדמים וחושף את העבודה שמאחורי היצירות: התיקונים, השינויים, השיבושים שנפלו במהדורות הקודמות והדיאלוג המתמשך בין סופר לעורך",
+   "link": "https://www.ynet.co.il/entertainment/article/yokra14961300",
+   "source": "ynet תרבות",
+   "lang": "he",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/29/SJ5xPAFkXg/SJ5xPAFkXg_0_0_1920_1080_0_medium.jpg",
+   "published": "2026-12-03T22:00:00+00:00",
+   "quiet": false,
+   "also": [],
+   "feeds": [
+    "culture:0"
+   ],
+   "important": false,
+   "multi": 1,
+   "ai_summary": "מקבץ חדש של סיפוריו המוקדמים של הסופר א״ב יהושע יוצא לאור לציון 90 שנה להולדתו.",
+   "score": 2,
+   "first_seen": "2026-12-04T04:58:00+00:00"
+  },
+  {
+   "id": "a4f9d8808ddd",
+   "tab": "culture",
+   "feed": "culture:0",
+   "title": "80: אמני ישראל חוזרים לרגעים הקטנים והגדולים עם חוה אלברשטיין",
+   "summary": "מכתב מפתיע שנשלח לעידן רייכל, זיכרון רחוק של שלמה ארצי מימיו בלונדון, מפגש של עולים חדשים שריטה לא שוכחת, ופגישה ראשונה אחת בבאר-שבע ששינתה ליהודית רביץ את הכל",
+   "link": "https://www.ynet.co.il/entertainment/article/yokra14973360",
+   "source": "ynet תרבות",
+   "lang": "he",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/30/B111g9xokml/B111g9xokml_0_0_1920_1080_0_medium.jpg",
+   "published": "2026-12-03T22:00:00+00:00",
+   "quiet": false,
+   "also": [],
+   "feeds": [
+    "culture:0"
+   ],
+   "important": false,
+   "multi": 1,
+   "ai_summary": "אמנים ישראלים מציינים יום הולדת שמונים לזמרת חוה אלברשטיין עם זיכרונות מקריירה ארוכת שנים.",
+   "score": 2,
+   "first_seen": "2026-12-04T04:58:00+00:00"
+  },
+  {
+   "id": "c83aaf7932b3",
+   "tab": "weird",
+   "feed": "weird:2",
+   "title": "National Geographic explorers unearth 2 ancient Mayan tombs",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNnJONnpkQ1EwRjQ0X2dDWGV1YlFCdkEyVGtmV09PV05tZVJFWlE1MWlGem1VM0diQVZIWXFKMkFxdDZFYTk5TURCODhnNjlkV3A3cFBEWlllbXNEZ2VlWDBvMXZqd3RkM3piQ2V0TmN2c3dNbUFUT3p4ZXlZSGNzdzFrMjVwUHZyTDBNb3EzYm1hbjFaSmlXSy03amhrLVFqS3Q1QW1oUzdoWnfSAbABQVVfeXFMT2dWNUt1RUZjWUxBQ25yM0NMdmItd2JjTGRSTjZZN3lzdVpEaUVjNUFBZU15R1J1a0M3OTVpcUl3ZXJUaXAyZ05jTnNPNzN1aHpFWHBpbzFSdG9nYkJ5SkpHSElwa0o4d1gzS21DdXBqOElYRElzVEZyNldOTE0tbnNLZ2FrZy04eUJLV3ZMcGdVaHB5T0JfUjd5TUx1bWVDc3pRaXlzNE0tU3N2TVBXdjM?oc=5",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "lang": "en",
+   "image": "",
+   "published": "2026-12-03T21:17:39+00:00",
+   "quiet": false,
+   "also": [],
+   "feeds": [
+    "weird:2"
+   ],
+   "important": false,
+   "multi": 1,
+   "ai_summary": "ארכאולוגים חשפו בגואטמלה שני קברי מאיה עתיקים ששופכים אור על תולדות התרבות.",
+   "score": 3,
+   "first_seen": "2026-12-04T04:58:00+00:00"
+  },
+  {
+   "id": "560268e6e5a7",
+   "tab": "weird",
+   "feed": "weird:1",
+   "title": "להקת כלבים משוטטים צדה תן | תיעוד קשה",
+   "summary": "תופעת הכלבים המשוטטים מהווה איום הולך וגובר על חיות הבר, בהן תנים וצבאים, וגם על בריאות הציבור בשל הסכנה להפצת כלבת. במקרה שתועד נראים שישה כלבים צדים והורגים בדרום הר חברון",
+   "link": "https://www.ynet.co.il/environment-science/article/rk001o4yxxg",
+   "source": "ynet בעלי חיים",
+   "lang": "he",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/03/HJAwXQ1emg/HJAwXQ1emg_0_0_1280_721_0_medium.jpg",
+   "published": "2026-12-03T19:04:56+00:00",
+   "quiet": false,
+   "also": [],
+   "feeds": [
+    "weird:1"
+   ],
+   "important": false,
+   "multi": 1,
+   "ai_summary": "תיעוד של להקת כלבים משוטטים תוקפת תן בדרום הר חברון מעורר דאגה מהפצת מחלת הכלבת.",
+   "score": 3,
+   "first_seen": "2026-12-04T04:58:00+00:00"
+  },
+  {
+   "id": "f641bb288858",
+   "tab": "sports",
+   "feed": "sports:0",
+   "title": "הפועל ת\"א בדרך לזעזוע? מעמד איטודיס התערער, סקאריולו מועמד",
+   "summary": "ההפסד לארמני מילאנו והירידה למאזן שלילי ביורוליג הגבירו את הלחץ על המאמן היווני, כשגם המתיחות בחדר ההלבשה ברקע. עופר ינאי סיכם את התחושות בציוץ: \"נקודת שפל\"",
+   "link": "https://www.ynet.co.il/sport/israelibasketball/article/r141u81eqe",
+   "source": "ynet ספורט",
+   "lang": "he",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/03/28/H1dxSlSoWg/H1dxSlSoWg_362_163_2338_1316_0_medium.jpg",
+   "published": "2026-12-03T21:02:12+00:00",
+   "quiet": false,
+   "also": [
+    "וואלה ספורט"
+   ],
+   "feeds": [
+    "sports:0",
+    "sports:1"
+   ],
+   "important": false,
+   "multi": 2,
+   "ai_summary": "מעמדו של מאמן הפועל תל אביב בכדורסל התערער לאחר רצף הפסדים ביורוליג.",
+   "score": 2,
+   "first_seen": "2026-12-04T04:58:00+00:00"
+  },
+  {
+   "id": "7ef0a73ad75a",
+   "tab": "sports",
+   "feed": "sports:0",
+   "title": "חגיגה אדומה: הפועל ת\"א הביסה 1:5 את מכבי נתניה",
+   "summary": "אחרי המעידה במושבה, האדומים חזרו למסלול עם תצוגת שיא בבלומפילד. למקין (2) ואלקוקין (6) כבשו בתוך שש דקות, דאפה (70), פלקאו (76) וללינדל (88) השלימו את החגיגה. הפער מהמוליכה מכבי ת\"א: 2 נקודות. מאור לוי (50) רק צימק ליהלומים",
+   "link": "https://www.ynet.co.il/sport/israelisoccer/article/rkrhtgkg7g",
+   "source": "ynet ספורט",
+   "lang": "he",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/03/HyWJbG41gXe/HyWJbG41gXe_428_50_2546_1433_0_medium.jpg",
+   "published": "2026-12-03T19:58:49+00:00",
+   "quiet": false,
+   "also": [
+    "וואלה ספורט"
+   ],
+   "feeds": [
+    "sports:0",
+    "sports:1"
+   ],
+   "important": false,
+   "multi": 2,
+   "ai_summary": "הפועל תל אביב הביסה 1:5 את מכבי נתניה וצימקה את הפער מפסגת ליגת העל.",
+   "score": 2,
+   "first_seen": "2026-12-04T04:58:00+00:00"
+  },
+  {
    "id": "64cbfc67cd80",
    "tab": "israel",
    "feed": "israel:4",
@@ -66,7 +787,9 @@
    "published": "2026-12-03T08:46:00+00:00",
    "quiet": false,
    "also": [
-    "וואלה"
+    "וואלה",
+    "ynet",
+    "מעריב"
    ],
    "feeds": [
     "israel:4",
@@ -76,7 +799,6 @@
    "multi": 2,
    "ai_summary": "צה״ל חיסל ברצועת עזה שני מחבלים ששתפו פעולה בטבח שבעה באוקטובר.",
    "score": 4,
-   "top": 2,
    "first_seen": "2026-12-03T16:59:25+00:00"
   },
   {
@@ -143,7 +865,6 @@
    "multi": 1,
    "ai_summary": "מפקד חיל הים הסורי נהרג בסעודיה בתקיפה של המורדים החות׳ים מתימן.",
    "score": 4,
-   "top": 3,
    "first_seen": "2026-12-03T16:59:25+00:00"
   },
   {
@@ -246,7 +967,9 @@
    "image": "https://img.wcdn.co.il/3/7/5/1/3751628-46.jpg",
    "published": "2026-12-03T15:06:12+00:00",
    "quiet": false,
-   "also": [],
+   "also": [
+    "כאן 11"
+   ],
    "feeds": [
     "israel:1"
    ],
@@ -277,7 +1000,6 @@
    "ai_summary": "מחירי החשמל בישראל צפויים להתייקר החל מ-1 בינואר.",
    "score": 5,
    "important_reason": "ai",
-   "top": 1,
    "first_seen": "2026-12-03T16:59:25+00:00"
   },
   {
@@ -350,7 +1072,6 @@
    "multi": 2,
    "ai_summary": "רוסיה שיגרה גל תקיפות כטב״מים וטילים קטלני לעבר מרכז קייב.",
    "score": 4,
-   "top": 4,
    "first_seen": "2026-12-03T16:59:25+00:00"
   },
   {
@@ -510,7 +1231,6 @@
    "multi": 1,
    "ai_summary": "מיליארדרים בעולם משקיעים סכומי עתק במחקרים להארכת חיים ולמניעת הזדקנות.",
    "score": 4,
-   "top": 5,
    "first_seen": "2026-12-03T16:59:25+00:00"
   },
   {
@@ -1508,7 +2228,9 @@
    ],
    "important": false,
    "multi": 1,
-   "first_seen": "2026-12-03T16:59:25+00:00"
+   "first_seen": "2026-12-03T16:59:25+00:00",
+   "ai_summary": "מניית סול ג׳ל זינקה בעקבות הצלחה בניסוי קליני בתרופה לטיפול בסרטן עור נדיר.",
+   "score": 4
   },
   {
    "id": "183c25bcc567",
@@ -6502,7 +7224,7 @@
    "name": "BBC",
    "ok": true,
    "via": "rss",
-   "count": 35,
+   "count": 38,
    "error": null
   },
   {
@@ -6534,7 +7256,7 @@
    "name": "Sky News",
    "ok": true,
    "via": "rss",
-   "count": 4,
+   "count": 3,
    "error": null
   },
   {
@@ -6558,7 +7280,7 @@
    "name": "Bing News",
    "ok": true,
    "via": "bing",
-   "count": 10,
+   "count": 12,
    "error": null
   },
   {
@@ -6566,7 +7288,7 @@
    "name": "Bing News",
    "ok": true,
    "via": "bing",
-   "count": 11,
+   "count": 12,
    "error": null
   },
   {
@@ -6574,7 +7296,7 @@
    "name": "Bing News",
    "ok": true,
    "via": "bing",
-   "count": 7,
+   "count": 12,
    "error": null
   },
   {
@@ -6654,7 +7376,7 @@
    "name": "Bing News",
    "ok": true,
    "via": "bing",
-   "count": 11,
+   "count": 10,
    "error": null
   },
   {
@@ -6670,7 +7392,7 @@
    "name": "Bing News",
    "ok": true,
    "via": "bing",
-   "count": 11,
+   "count": 12,
    "error": null
   },
   {
@@ -6678,7 +7400,7 @@
    "name": "Bing News",
    "ok": true,
    "via": "bing",
-   "count": 7,
+   "count": 8,
    "error": null
   },
   {
@@ -6702,7 +7424,7 @@
    "name": "Bing News",
    "ok": true,
    "via": "bing",
-   "count": 10,
+   "count": 8,
    "error": null
   },
   {
@@ -6726,7 +7448,7 @@
    "name": "Bing News",
    "ok": true,
    "via": "bing",
-   "count": 10,
+   "count": 9,
    "error": null
   },
   {
@@ -6750,7 +7472,7 @@
    "name": "Bing News",
    "ok": true,
    "via": "google",
-   "count": 14,
+   "count": 45,
    "error": null
   },
   {
@@ -6780,55 +7502,96 @@
  ],
  "ai": {
   "used": true,
-  "model": "gemini-flash-lite-latest",
+  "model": "gemini-3.6-flash",
   "skipped_models": [
-   "gemini-flash-latest: ModelUnavailable",
-   "gemini-3.6-flash: ModelUnavailable",
-   "gemini-3.5-flash: ModelUnavailable"
+   "gemini-flash-latest: ModelUnavailable"
   ],
   "batches": 4,
   "failed_batches": 0,
-  "removed": 29,
+  "removed": 71,
   "rescued": 0,
-  "summarized": 107,
+  "summarized": 49,
   "reason": null,
   "removed_titles": [
-   "מרין לה פן: אם איבחר, אתנגד להכרת צרפת במדינה פלסטינית. זו מדינת טרור",
-   "ששת חברי סיעת ביחד נפגשו עם איזנקוט; צוותי המו\"מ ייפגשו בהמשך היום",
-   "פצצה פוליטית: כל חברי ביחד נפרדים מבנט - \"נמשיך במו\"מ עצמאי מול איזנקוט\"",
-   "\"קשה לי מאוד\": הדס קליין חושפת מה עובר עליה",
-   "אף מפלגה לא רוצה את התיק הזה - כעת מגיעה האזהרה החמורה: \"אזרחי ישראל ייפגעו\"",
-   "פטור בחוק יסוד, מי שלא לומד - יגויס: פרטים חדשים ממתווה איזנקוט והחרדים",
-   "הרוח החיה מאחורי המהלך נגד בנט: \"הנאמנות אליו הייתה גדולה יותר מההתחלה\"",
-   "Voters prepare to drop their marbles in ‘uniquely Gambian’ electoral process",
+   "ראשי גוש השינוי נפגשו: איזנקוט מחכה לתשובת הרבנים במוצ\"ש כדי להכריז \"עלה בידי\"",
+   "מפתחות הממשלה בידי החרדים - והבחירה גדולה מאיזנקוט | גיא בוסי",
+   "סנצ'ס הפסיד - וידידי ישראל התחזקו | מיכאל קליינר",
+   "הימין הקיצוני מסכן את ההתיישבות יותר ממה שהשמאל אי פעם הצליח | לילך סיגן",
+   "לא על היהדות הזאת שמרנו בגלות",
+   "עכשיו אפשר לספר: התוכנית החשאית של בנט שקדמה למרד במפלגתו | פרטים חדשים",
+   "קריאה אחרונה למילואימניקים: הכספים האבודים בדרך להימחק | אבי אשכנזי",
+   "סנצ'ס הובס: ספרד בדרך לעידן חדש | ד\"ר ענת הוכברג-מרום",
+   "לתגמול המפקדים יש תקרה, לנטל עליהם אין",
+   "החליף אידיאולוגיה, החליף אנשים ובסוף נותר לבד",
+   "מה עם עקרון הסבירות?",
+   "סגנית נשיא הפיליפינים עלתה לדוכן העדים במשפט ההדחה שלה",
+   "רועי מור (משתתף/ת)",
+   "אביב מנשה (משתתף)",
+   "שובל זוהר אהרוני (משתתפת)",
+   "ניצחון נוסף לדמוקרטים בארה\"ב: זכו במושב ה-260 בבית הנבחרים",
+   "3.12.2026-מסביב לחצות: שעה של ג'אז ועוד",
+   "Exiled opposition leader Edmundo González returns to Venezuela",
+   "US 'concerned' by reported plans to fund BBC with streaming service fee",
+   "טראמפ כבר לא יוכל לתקוף באיראן? המגעים בקונגרס בעיצומם",
    "India's parliament expansion draws scrutiny over gerrymandering, Modi gains",
-   "טראמפ תוקף את ועדת נובל: ״הממסד הפוליטי בנורבגיה מנע ממני את הפרס\"",
-   "סערה בוועדת פרס נובל לשלום: היו\"ר יוחלף, המועמד לרשת אותו קרא להחרים את ישראל",
-   "הדמוקרטיה הגדולה בעולם משנה את פניה: הרפורמה שהציתה מחאות בהודו",
-   "Trump Says Ousting Of Nobel Prize Head Proves Committee Is 'Highly Political'",
-   "Editorial: Trump shows his true colors once again",
-   "טראמפ כבר בודק מי יחליף את הגסת': אלה השמות על השולחן",
-   "Nobel Peace Prize chair ousted in historic move, and Trump says it proves his point",
-   "\"בלתי נמנע\": טראמפ שוב מחפש מחליף להגסת' | אלה המועמדים לשר ההגנה",
-   "בוושינגטון פוסט דווח כי טראמפ שאל מקורבים על מחליפים פוטנציאליים, מחשש שהגסת' יהפוך לנטל פוליטי ...",
-   "בעקבות החלטת נורבגיה: טראמפ תוקף את ועדת נובל",
-   "Trump Has Asked Aides About A Potential Hegseth Replacement, Report Says",
-   "Jack Smith Announces Trump Prosecutions Tell-All Warning of Threat to ‘Rule of Law’: ‘We Are Losing’",
-   "הדרמה הפוליטית דוחפת את השווקים: עליות בבורסה, הדולר בירידה",
-   "בגוש השינוי מעריכים: איזנקוט יכריז כבר היום \"עלה בידי\"",
-   "תוכניתה של לוסי אהריש תרד מערוץ 13 | פרסום ראשון",
-   "פיני בלילי, שהפך לאייקון אופנה ואושיית רשת, מדבר על החיים הסוערים כפרשן פוליטי",
-   "A Bizarre Run Codes (December 2026)",
-   "You May Never Meet the Family You Help This Christmas",
-   "TNT Sports offers for December 2026: Best deals and how to watch for less",
-   "Jerry Carl still calls post-election gas price drop ‘very bizarre’ despite industry explanations"
-  ]
+   "טראמפ מכחיש: לא שוקל להחליף את הגסת'",
+   "Trump announces 4 nominees to Tennessee Valley Authority Board of Directors",
+   "Trump says he could 'very easily' change his mind on Jensen Huang",
+   "Trump grants pardons, commutations for 63 individuals",
+   "Trump says Federal Reserve chair Warsh reached out to praise economic growth",
+   "'Never been anything like it': Trump says Fed's Warsh called to gush about economy",
+   "Trump calls out Fed's ‘inflation yips,’ says strong economy demands lower rates",
+   "Trump set to announce more than 60 pardons, sources say",
+   "Trump Says Contractors Should Check With Him Before Answering Congressional Inquiries",
+   "Trump Says Jensen Huang ‘Must Be Allowed’ to Continue Development on Chips Superior to Blackwell",
+   "Donald Trump lashes out at 'ridiculous' tariff critics, calls them 'dummies' in late-night Truth Social post",
+   "Trump fires off lengthy post amid heated Huang hearing",
+   "Trump says Nobel Peace Prize head's ouster proves why he was snubbed",
+   "Trump Criticizes Warnock’s Questioning in Hearing",
+   "Trump Rips Into Elizabeth Warren for Her ‘Grilling’ of Jensen Huang in Bonkers Truth Social Tirade",
+   "Trump Defends Huang on Truth Social",
+   "מדוע עשרות אלפי בעלי דירות עשויים לשלם בקרוב יותר מס?",
+   "\"החלטנו לעצור קמפיין טלוויזיה אחרי שבוע, ולהעביר את התקציב לדיגיטל\"",
+   "לא רק להקריא סיפור. לצאת יחד למסע",
+   "בכוננות ספיגה",
+   "המצפן הפנימי שלך: איזה טיפוס את לפי הפילוסופיה הסינית",
+   "חמש הערות על ירושלים",
+   "Sensex Today | Stock Market LIVE Updates: Nifty surges to 25,700; market recovers from lows",
+   "Stock Market News, Dec. 3, 2026: Bitcoin Slides on Worries AI Could Crack Crypto",
+   "היא חזרה לשידור בוכה: הצופים שחשפו את הסוד של אחוזת האונליפאנס",
+   "500 קורות חיים ב-3 ימים: למה תחום הגיוס בהייטק שבור?",
+   "גם עולם יחסי הציבור נכנס לעידן ה-AI: המיזם החדש של שירן פרץ",
+   "Carney abandons 2030 climate target as his major projects bill advances",
+   "How raising cows taught city kids about their food",
+   "Refinery closing 'proves' Scotland needs carbon capture, says new boss",
+   "משה בר סימן טוב פורש ומדבר על הטעויות בקורונה, הזיכרונות ממחנה שורה והגזענות נגד רופאים ערבים",
+   "Nearly 1 in 3 Tennesseans skip ‘necessary’ healthcare because they can’t afford it, study finds",
+   "\"שם המשפחה שלי הוא 'שחרור', זה מחייב\": בוקר בחיי יזם שהלו\"ז שלו אף פעם לא קבוע",
+   "קראו לה בובה על חוט. היום היא קרימינולוגית קלינית | החיים החדשים של מיכל זוארץ",
+   "שמר גאון צוללת לסיפור המשפחתי ומספרת למה בעלה, שלמה בראבא, הוא מחזר אגדי",
+   "צלחת מנצחת / דנה ספקטור",
+   "אחרי ביקור במשרד של בעלה, שירלי מושיוף כתבה סדרה על בגידה",
+   "The Must-Book 2026 Travel Tuesday Deals Ending Tonight",
+   "Godzilla And Ultraman Had an Unofficial Crossover With This Bizarre American Toyline",
+   "Woman, 74, says 'wrinkles gone' using £15 'by far best cream' for mature skin",
+   "UK NEWS | Angry customer leaves Land Rover dangling over dealership in bizarre protest 👀",
+   "B&B Spoilers: Steffy’s Bizarre Behavior, Taylor Demands Answers",
+   "419 uninterrupted passes: Brazilian relegation battle comes to bizarre end",
+   "OHIO students bring stories to life at international Visual Discovery Conference",
+   "Emma Hardie enters cruise retail with Oceania Cruises partnership",
+   "The Bizarre Dodge Concept Car You'll Be Glad Never Made It To Market",
+   "Her Friends Guessed Dry Cleaning Involves Fast Wind And A Giant Sticky Sheet, Then A Laundry Expert Revealed It Started ",
+   "10 Funniest Far Side Comics About Mummies & Egypt",
+   "\"החלטה לא פשוטה\": ינאי יכריע לגבי הפרידה מאיטודיס",
+   "אחרי התבוסה: השיחה בין שחקני מכבי ת\"א והמסר שיצא ממנה"
+  ],
+  "retried_old": 1
  },
  "stats": {
-  "fetched": 983,
-  "too_old": 222,
-  "blocked": 23,
-  "allow_matched": 7,
-  "images_filled": 6
+  "fetched": 1022,
+  "too_old": 214,
+  "blocked": 20,
+  "allow_matched": 11,
+  "images_filled": 3
  }
 }
