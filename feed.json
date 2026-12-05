@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T12:55:52+00:00",
+ "generated_at": "2026-12-05T22:07:01+00:00",
  "tabs": [
   {
    "id": "israel",
@@ -54,6 +54,622 @@
  ],
  "articles": [
   {
+   "id": "94bd457adfae",
+   "tab": "israel",
+   "feed": "israel:1",
+   "title": "גננת בחריש נעצרה בחשד לתקיפת פעוט בגן לילדים עם צרכים מיוחדים",
+   "summary": "המשטרה עצרה היום (שבת) גננת תושבת האזור בחשד שתקפה פעוט בגן לילדים עם צרכים מיוחדים שבו עבדה בחריש. החקירה נפתחה לפני כמה ימים בעקבות דיווח על המקרה. הגננת נחקרה בתחנת עירון ונכלאה בתום חקירתה. המשטרה תבקש מחר (ראשון) מבית המשפט להאריך את מעצרה.",
+   "link": "https://www.walla.co.il/news/breaking-news/383964651",
+   "source": "וואלה",
+   "lang": "he",
+   "image": "https://img.wcdn.co.il/3/7/5/1/3751628-46.jpg",
+   "published": "2026-12-05T15:47:18+00:00",
+   "quiet": false,
+   "also": [
+    "כאן 11",
+    "ynet"
+   ],
+   "feeds": [
+    "israel:1",
+    "israel:4",
+    "israel:0"
+   ],
+   "important": false,
+   "multi": 3,
+   "ai_summary": "גננת בחריש נעצרה בחשד שתקפה פעוט בגן לילדים עם צרכים מיוחדים.",
+   "score": 3,
+   "first_seen": "2026-12-05T22:07:01+00:00"
+  },
+  {
+   "id": "faeaf0aaf72a",
+   "tab": "israel",
+   "feed": "israel:3",
+   "title": "על המחבלים מדרום סוריה אותרו חגורות נפץ ונשקים | פרטים חדשים",
+   "summary": "על המחבלים נתפסו גם רובים ורימוני יד • גורם ביטחוני: אי אפשר לפספס את זה שהם באו לבצע פיגוע • במערכת הביטחון נמצאים בכוננות גבוהה • עדיין לא ניתן לקבוע את זהותם של המחבלים • צה\"ל: \"רואים במשטר הסורי אחראי\"",
+   "link": "https://www.mako.co.il/news-israel/2026_q4/Article-dafe65d18c642a1032.htm",
+   "source": "N12",
+   "lang": "he",
+   "image": "https://img.mako.co.il/2026/12/04/sryaaravin_412_I_re_autoOrient_a.jpg",
+   "published": "2026-12-05T15:34:00+00:00",
+   "quiet": false,
+   "also": [
+    "כאן 11",
+    "ynet"
+   ],
+   "feeds": [
+    "israel:3",
+    "israel:4",
+    "israel:0"
+   ],
+   "important": false,
+   "multi": 3,
+   "ai_summary": "כוחות הביטחון סיכלו פיגוע בדרום סוריה ואיתרו על מחבלים חגורות נפץ ונשקים.",
+   "score": 4,
+   "top": 2,
+   "first_seen": "2026-12-05T22:07:01+00:00"
+  },
+  {
+   "id": "7cc5a9916719",
+   "tab": "israel",
+   "feed": "israel:0",
+   "title": "המחבל ממוצא פלסטיני הוצא להורג בידי כיתת יורים בארה\"ב",
+   "summary": "לראשונה מאז 1945 - הוצאה להורג בצבא ארה\"ב בידי כיתת יורים. המחבל נידאל חסן, פסיכיאטר ממוצא פלסטיני שרצח 13 בני אדם ופצע יותר מ-30 בטבח בבסיס פורט הוד שבטקסס ב-2009, נורה על ידי 13 חיילים מתנדבים. 55 שורדים ובני משפחות הקורבנות נכחו. הערעור האחרון שלו נדחה דקות לפני הירי",
+   "link": "https://www.ynet.co.il/news/article/bjofvb11e7e",
+   "source": "ynet",
+   "lang": "he",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2013/08/06/4783714/4783714_19_0_1231_693_0_medium.jpg",
+   "published": "2026-12-05T19:24:06+00:00",
+   "quiet": false,
+   "also": [
+    "כאן 11"
+   ],
+   "feeds": [
+    "israel:0",
+    "israel:4"
+   ],
+   "important": false,
+   "multi": 2,
+   "ai_summary": "המחבל נידאל חסן שרצח 13 בני אדם בבסיס פורט הוד הוצא להורג בארה״ב.",
+   "score": 3,
+   "first_seen": "2026-12-05T22:07:01+00:00"
+  },
+  {
+   "id": "46afae4c8b11",
+   "tab": "israel",
+   "feed": "israel:1",
+   "title": "חמישה נפגעים באירוע ירי במנהרת אכסאל, אחד מהם במצב קשה",
+   "summary": "אדם אחד נפגע באורח קשה וארבעה באורח בינוני באירוע ירי לעבר מכונית היום (שבת) במנהרת אכסאל בכביש 60, בין אכסאל לנצרת. מכונית בוערת בתוך המנהרה, וחלק מהנפגעים סובלים גם משאיפת עשן. צוותי מד״א נמצאים בזירה.",
+   "link": "https://www.walla.co.il/news/breaking-news/383964645",
+   "source": "וואלה",
+   "lang": "he",
+   "image": "https://img.wcdn.co.il/3/7/5/1/3751628-46.jpg",
+   "published": "2026-12-05T15:23:40+00:00",
+   "quiet": false,
+   "also": [
+    "כאן 11"
+   ],
+   "feeds": [
+    "israel:1",
+    "israel:4"
+   ],
+   "important": false,
+   "multi": 2,
+   "ai_summary": "חמישה בני אדם נפגעו, בהם אחד במצב קשה, באירוע ירי במנהרת אכסאל.",
+   "score": 3,
+   "first_seen": "2026-12-05T22:07:01+00:00"
+  },
+  {
+   "id": "5650e76897ee",
+   "tab": "israel",
+   "feed": "israel:4",
+   "title": "פגישה עם רוני קובן עונה 11 | פרק 11 - שי גולדן",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBOdGNzaUMzUDVNQXFHVm96SGtRRV9KOXhlOWI1Skh0TGRfamdvUXhLdklDbnBIcEhmcDVtdVdpd0pET0k5ZTJDVUFsY1VLMEpQWnNuX1dzYUtIZnhhQWFIYjdZQmFZdWFNRVNIN0Qzdw?oc=5",
+   "source": "כאן 11",
+   "lang": "he",
+   "image": "",
+   "published": "2026-12-05T19:37:45+00:00",
+   "quiet": false,
+   "also": [],
+   "feeds": [
+    "israel:4"
+   ],
+   "important": false,
+   "multi": 1,
+   "ai_summary": "פרק חדש בתוכנית פגישה עם רוני קובן בהשתתפות שי גולדן.",
+   "score": 2,
+   "first_seen": "2026-12-05T22:07:01+00:00"
+  },
+  {
+   "id": "ee0f3e7c70c2",
+   "tab": "israel",
+   "feed": "israel:2",
+   "title": "\"באת לאנוס קטינות?\": התחזו לשוטרים באילת ושדדו נהג תמים",
+   "summary": "שלושה תושבי באר שבע ניגשו לנהג שנמנם ברכבו בטיילת באילת, הזדהו כבלשים, הטיחו בו האשמות שווא וסטרו לו. לאחר שרוקנו את תא המטען וגרמו נזק לרכב, גזרה עליהם השופטת עונשי מאסר בפועל ופיצויים",
+   "link": "https://www.maariv.co.il/news/law/article-1395593",
+   "source": "מעריב",
+   "lang": "he",
+   "image": "https://images.maariv.co.il/image/upload/f_auto,fl_lossy/c_fill,g_faces:center,h_438,w_778/730156",
+   "published": "2026-12-05T17:41:49+00:00",
+   "quiet": false,
+   "also": [],
+   "feeds": [
+    "israel:2"
+   ],
+   "important": false,
+   "multi": 1,
+   "ai_summary": "עונשי מאסר נגזרו על תושבי באר שבע שהתחזו לשוטרים ושדדו נהג באילת.",
+   "score": 3,
+   "first_seen": "2026-12-05T22:07:01+00:00"
+  },
+  {
+   "id": "cdbeaef3bc4c",
+   "tab": "israel",
+   "feed": "israel:2",
+   "title": "אלימות קשה באיו\"ש: שלושה לוחמים נפצעו וקצין רוסס בגז פלפל",
+   "summary": "שלושה לוחמים נפצעו ושלושה נוספים רוססו בגז פלפל לאחר שכוחות הביטחון החרימו ציוד בנייה וכלי רכב במאחזים. בצה\"ל ובמשטרה מסרו כי יפעלו למיצוי הדין עם המעורבים בהפרות הסדר ובאירוע בחווארה",
+   "link": "https://www.maariv.co.il/news/military/article-1395585",
+   "source": "מעריב",
+   "lang": "he",
+   "image": "https://images.maariv.co.il/image/upload/f_auto,fl_lossy/c_fill,g_faces:center,h_438,w_778/1169202",
+   "published": "2026-12-05T17:21:13+00:00",
+   "quiet": false,
+   "also": [],
+   "feeds": [
+    "israel:2"
+   ],
+   "important": false,
+   "multi": 1,
+   "ai_summary": "שלושה לוחמים נפצעו במהלך הפרות סדר ואלימות ביהודה ושומרון.",
+   "score": 3,
+   "first_seen": "2026-12-05T22:07:01+00:00"
+  },
+  {
+   "id": "f1ca0371dc9a",
+   "tab": "israel",
+   "feed": "israel:2",
+   "title": "עד 10 שנות מאסר: מייסד Gaza Now יועמד לדין באוסטריה",
+   "summary": "מוסטפא מועין עיאש, מייסד Gaza Now, יעמוד לדין באוסטריה בחשד לגיוס והעברת תרומות לחמאס, לחיזבאללה ולג'יהאד האסלאמי בהיקף מיליוני דולרים, בין היתר בקריפטו. הנאשם מכחיש. אם יורשע צפוי לעד עשר שנות מאסר",
+   "link": "https://www.maariv.co.il/news/world/article-1395580",
+   "source": "מעריב",
+   "lang": "he",
+   "image": "https://images.maariv.co.il/image/upload/f_auto,fl_lossy/c_fill,g_faces:center,h_438,w_778/1169196",
+   "published": "2026-12-05T17:19:56+00:00",
+   "quiet": false,
+   "also": [],
+   "feeds": [
+    "israel:2"
+   ],
+   "important": false,
+   "multi": 1,
+   "ai_summary": "מייסד ארגון עזה עכשיו יועמד לדין באוסטריה בחשד למימון חמאס וחיזבאללה.",
+   "score": 3,
+   "first_seen": "2026-12-05T22:07:01+00:00"
+  },
+  {
+   "id": "8173e99bc774",
+   "tab": "world",
+   "feed": "world:3",
+   "title": "Luigi Mangione asks US judge for no more than 25-year sentence for healthcare CEO killing",
+   "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUFlVS3lmVW1BVXhjQXJMSjFrNFNRNUdOeXV4MTB1WUxnbktzMVYtVWJuQkNUU1lFQUJaTmJpNU43emJkbW8zX0xOQ3ZpWHlKeWRFRGdLYkxnQ2k1VE52UzVmSjRxUmVhS2Q4VGlmbllhVFNjWjd2UlZvTXNDQjdwczU2Q2VvcDIxaDZtcUxjbUUzbXFObS1WcmhDWTV5T2NkZ1E?oc=5",
+   "source": "The Guardian",
+   "lang": "en",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/16da/live/a6fc9070-f0db-11f1-9e7a-2f3e6e7f1688.jpg",
+   "published": "2026-12-05T16:39:00+00:00",
+   "quiet": false,
+   "also": [
+    "BBC"
+   ],
+   "feeds": [
+    "world:3",
+    "world:0"
+   ],
+   "important": false,
+   "multi": 2,
+   "ai_summary": "הנאשם ברצח מנכ״ל חברת ביטוח הבריאות בארה״ב ביקש עונש של עד 25 שנות מאסר.",
+   "score": 3,
+   "first_seen": "2026-12-05T22:07:01+00:00"
+  },
+  {
+   "id": "d013f440e712",
+   "tab": "world",
+   "feed": "world:4",
+   "title": "Eight hostages among 16 killed after gold mine attack",
+   "summary": "An attack on a gold mine in southwest Pakistan, has left eight hostages, seven gunmen and a soldier dead, officials have said.",
+   "link": "https://news.sky.com/story/five-killed-and-foreign-nationals-held-hostage-in-pakistan-mine-attack-13620214",
+   "source": "Sky News",
+   "lang": "en",
+   "image": "https://e3.365dm.com/26/12/1920x1080/skynews-pakistan-attack_7425624.jpg?20261205204651",
+   "published": "2026-12-05T11:32:00+00:00",
+   "quiet": false,
+   "also": [
+    "BBC"
+   ],
+   "feeds": [
+    "world:4",
+    "world:0"
+   ],
+   "important": false,
+   "multi": 2,
+   "ai_summary": "שישה עשר בני אדם, בהם שמונה בני ערובה, נהרגו המתקפה על מכרה זהב בפקיסטן.",
+   "score": 3,
+   "first_seen": "2026-12-05T22:07:01+00:00"
+  },
+  {
+   "id": "53a60a4f6144",
+   "tab": "world",
+   "feed": "world:3",
+   "title": "US executes Fort Hood shooter by military firing squad",
+   "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONE8tWmRSMC1FdmVLWElRTGw4UHFVNmNMTkhlbGI2N0wwU05VaEJOSnNfV1NmV2R6eTUtRWhDcllkYW81dUhVS0lCdkJqRXUyRWRwMWJqS0YxR1h3MUNrR1EyRHZkVDZQa3JNeld3Z3NCV0RIVTJNV0hFTXl0Vi1IeXh5TUQ?oc=5",
+   "source": "The Guardian",
+   "lang": "en",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg",
+   "published": "2026-12-05T11:00:00+00:00",
+   "quiet": false,
+   "also": [
+    "BBC"
+   ],
+   "feeds": [
+    "world:3",
+    "world:0"
+   ],
+   "important": false,
+   "multi": 2,
+   "ai_summary": "צבא ארה״ב הוציא להורג בכיתת יורים את המחבל מביצוע הטבח בבסיס פורט הוד.",
+   "score": 3,
+   "first_seen": "2026-12-05T22:07:01+00:00"
+  },
+  {
+   "id": "e1748735de58",
+   "tab": "world",
+   "feed": "world:0",
+   "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+   "summary": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
+   "link": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "lang": "en",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/04e7/live/d1446220-f047-11f1-ae32-31dc6dbf9c2e.jpg",
+   "published": "2026-12-05T03:44:06+00:00",
+   "quiet": false,
+   "also": [
+    "Sky News"
+   ],
+   "feeds": [
+    "world:0",
+    "world:4"
+   ],
+   "important": false,
+   "multi": 2,
+   "ai_summary": "מנכ״ל אנבידיה השיב ״איני זוכר״ ו״איני יודע״ מעל 250 פעמים בעדות חסויה.",
+   "score": 3,
+   "first_seen": "2026-12-05T22:07:01+00:00"
+  },
+  {
+   "id": "4586a994d708",
+   "tab": "world",
+   "feed": "world:0",
+   "title": "Greece tax site temporarily taken offline over cyber-attack",
+   "summary": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems.",
+   "link": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "lang": "en",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/32b4/live/5b6cd0e0-f0de-11f1-9e7a-2f3e6e7f1688.jpg",
+   "published": "2026-12-05T20:16:36+00:00",
+   "quiet": false,
+   "also": [],
+   "feeds": [
+    "world:0"
+   ],
+   "important": false,
+   "multi": 1,
+   "ai_summary": "אתר המסים הממשלתי ביוון הורד באופן זמני מהרשת בעקבות מתקפת סייבר.",
+   "score": 3,
+   "first_seen": "2026-12-05T22:07:01+00:00"
+  },
+  {
+   "id": "43fe474055be",
+   "tab": "world",
+   "feed": "world:2",
+   "title": "לראשונה מאז 1961: הוצא להורג המחבל מפורט הוד",
+   "summary": "17 שנים לאחר שביצע את פיגוע הירי בבסיס הצבאי בטקסס שבו נרצחו 13 בני אדם, נידאל חסן הוצא להורג. ההוצאה להורג מגיעה לאחר שנים של מאבקים משפטיים",
+   "link": "https://www.mako.co.il/news-world/2026_q4/Article-de8683f065742a1026.htm",
+   "source": "N12 עולם",
+   "lang": "he",
+   "image": "https://img.mako.co.il/2026/10/06/GettyImages-98350519_autoOrient_a.jpg",
+   "published": "2026-12-05T19:20:00+00:00",
+   "quiet": false,
+   "also": [],
+   "feeds": [
+    "world:2"
+   ],
+   "important": false,
+   "multi": 1,
+   "ai_summary": "המחבל נידאל חסן שרצח 13 בני אדם בבסיס צבאי בטקסס הוצא להורג בארה״ב.",
+   "score": 3,
+   "first_seen": "2026-12-05T22:07:01+00:00"
+  },
+  {
+   "id": "a45d88072945",
+   "tab": "world",
+   "feed": "world:2",
+   "title": "אחרי שהישראלים התאהבו: באי השכן הודיעו שהם מבטלים את כל הטיסות לשבוע שלם",
+   "summary": "נמל התעופה של קורפו ביוון ייסגר מ-20 בינואר לצורך שיפוץ המסלול, כך לפי הודעה שפורסמה באתר הרשמי של הנמל. בתקופה זו יושעו כל הטיסות המסחריות והפרטיות אל האי וממנו, ומי שירצה להגיע אליו יצטרך לעבור דרך הים",
+   "link": "https://www.mako.co.il/news-world/2026_q4/Article-b41a30952f642a1026.htm",
+   "source": "N12 עולם",
+   "lang": "he",
+   "image": "https://img.mako.co.il/2026/10/04/corfu124_re_autoOrient_a.jpg",
+   "published": "2026-12-05T16:13:00+00:00",
+   "quiet": false,
+   "also": [],
+   "feeds": [
+    "world:2"
+   ],
+   "important": false,
+   "multi": 1,
+   "ai_summary": "נמל התעופה באי קורפו ביוון ייסגר לטיסות לשבוע החל מ-20 בינואר עקב עבודות שיפוץ.",
+   "score": 4,
+   "top": 3,
+   "first_seen": "2026-12-05T22:07:01+00:00"
+  },
+  {
+   "id": "bea85326bd70",
+   "tab": "trump",
+   "feed": "trump:4",
+   "title": "טהרן מציבה תנאים: \"טראמפ הפר את חתימתו תוך שבועיים, אין פתרון צבאי\"",
+   "summary": "שר החוץ האיראני דחה את הטענות על תקיפת מדינות המפרץ והבהיר כי ארצו פוגעת רק בבסיסים אמריקאיים. לדבריו, רק משא ומתן יסיים את העימות לאחר שטראמפ הפר את הסכם ההבנות תוך שבועיים ...",
+   "link": "https://www.msn.com/he-il/news/other/%D7%98%D7%94%D7%A8%D7%9F-%D7%9E%D7%A6%D7%99%D7%91%D7%94-%D7%AA%D7%A0%D7%90%D7%99%D7%9D-%D7%98%D7%A8%D7%90%D7%9E%D7%A4-%D7%94%D7%A4%D7%A8-%D7%90%D7%AA-%D7%97%D7%AA%D7%99%D7%9E%D7%AA%D7%95-%D7%AA%D7%95%D7%9A-%D7%A9%D7%91%D7%95%D7%A2%D7%99%D7%99%D7%9D-%D7%90%D7%99%D7%9F-%D7%A4%D7%AA%D7%A8%D7%95%D7%9F-%D7%A6%D7%91%D7%90%D7%99/ar-AA2iVXeC",
+   "source": "מעריב on MSN",
+   "lang": "he",
+   "image": "https://www.bing.com/th?id=ORMS.cbc3a16478d3f13efe70bbbb28b7f68e&pid=News&w=700&h=394&c=7",
+   "published": "2026-12-05T10:32:00+00:00",
+   "quiet": false,
+   "also": [],
+   "feeds": [
+    "trump:4"
+   ],
+   "important": false,
+   "multi": 1,
+   "ai_summary": "שר החוץ של איראן טען כי רק משא ומתן יביא לסיום העימות מול ארצות הברית והדגיש שאין פתרון צבאי.",
+   "score": 3,
+   "first_seen": "2026-12-05T22:07:01+00:00"
+  },
+  {
+   "id": "dd2993a94b3a",
+   "tab": "trump",
+   "feed": "trump:2",
+   "title": "Trump says he will meet Kim Jong Un \"pretty soon\"",
+   "summary": "US President Donald Trump has said he will meet North Korean leader Kim Jong Un \"pretty soon\". Details: Trump said he has a \"great relationship\" with the North Korean leader. The US president expects ...",
+   "link": "https://www.yahoo.com/news/politics/articles/trump-says-meet-kim-jong-085000567.html",
+   "source": "Yahoo",
+   "lang": "en",
+   "image": "https://www.bing.com/th?id=ONUT.a2RzY1UEnzEc0jYIGLpwvQ&pid=News&w=700&h=394&c=7",
+   "published": "2026-12-05T00:50:00+00:00",
+   "quiet": false,
+   "also": [
+    "Newsweek on MSN"
+   ],
+   "feeds": [
+    "trump:2"
+   ],
+   "important": false,
+   "multi": 1,
+   "ai_summary": "נשיא ארצות הברית דונלד טראמפ הודיע כי הוא צפוי להיפגש בקרוב עם מנהיג צפון קוריאה קים ג׳ונג און.",
+   "score": 3,
+   "first_seen": "2026-12-05T22:07:01+00:00"
+  },
+  {
+   "id": "28d2189bc8be",
+   "tab": "trump",
+   "feed": "trump:0",
+   "title": "‘They have asked me to be involved’: Donald Trump announces approach for helping end MLB lockout",
+   "summary": "MLB is now in its second lockout in five years, and the owners’ push to institute a salary cap and a salary floor has become tis the largest point of contention between the league and its players. MLB ...",
+   "link": "https://sports.yahoo.com/mlb/articles/asked-involved-donald-trump-announces-150529331.html",
+   "source": "Yahoo Sports",
+   "lang": "en",
+   "image": "https://s.yimg.com/lo/mysterio/api/b6b89366ebf17499bd933e090a106c8bf1b4a107a44bbc74a4d102f46500cdc0/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_comeback_288%2F96090ca66aa442845a242032a55bc28e.png",
+   "published": "2026-12-04T07:05:00+00:00",
+   "quiet": false,
+   "also": [],
+   "feeds": [
+    "trump:0"
+   ],
+   "important": false,
+   "multi": 1,
+   "ai_summary": "נשיא ארצות הברית דונלד טראמפ הודיע כי התבקש להתערב כדי לסייע בסיום השביתה בליגת הבייסבול האמריקנית.",
+   "score": 2,
+   "first_seen": "2026-12-05T22:07:01+00:00",
+   "image_tried": true
+  },
+  {
+   "id": "fad673d98ea5",
+   "tab": "economy",
+   "feed": "economy:2",
+   "title": "ביטקוין צולל לכ-42 אלף דולר: האזהרה שהכניסה את שוק הקריפטו לפאניקה",
+   "summary": "שוק הקריפטו עובר סוף שבוע של מפולת, כשהפחד נוגע לאחת ההבטחות הבסיסיות של ביטקוין - הביטחון שאיש אינו יכול לקחת את המטבעות שלכם בלי המפתח הסודי. אזהרות אמריקניות על התקדמות הבינה המלאכותית הציתו חשש לעתיד האבטחה הדיגיטלית, וגל המכירות הפך במהירות לשרשרת של סגירות כפויות. נכון לבדיקה היום (שבת), 5 בדצמבר, ביטקוין נסחר סביב 42,200 דולר, לאחר ירידה של כ-18% ביממה וכ-29% בשבוע, לפי CoinGecko. בשפל היומ",
+   "link": "https://finance.walla.co.il/item/3878618",
+   "source": "וואלה כסף",
+   "lang": "he",
+   "image": "https://images.wcdn.co.il/f_auto,q_auto,w_300/4/0/1/1/4011710-46.png",
+   "published": "2026-12-05T21:22:00+00:00",
+   "quiet": false,
+   "also": [],
+   "feeds": [
+    "economy:2"
+   ],
+   "important": false,
+   "multi": 1,
+   "ai_summary": "מחיר הביטקוין צנח לכ-42 אלף דולר בעקבות חששות מהתקדמות הבינה המלאכותית ואבטחת המטבעות.",
+   "score": 4,
+   "top": 4,
+   "first_seen": "2026-12-05T22:07:01+00:00"
+  },
+  {
+   "id": "2524a7bf9421",
+   "tab": "economy",
+   "feed": "economy:0",
+   "title": "אנתרופיק ו-OpenAI בהודעה משותפת: גילינו חולשות במערכות ההצפנה שמגינות על האינטרנט",
+   "summary": "אנתרופיק ו-OpenAI חשפו כי מודלי AI מתקדמים שפיתחו סייעו באיתור חולשות מתמטיות בשיטות הצפנה המשמשות לאבטחת האינטרנט, והעבירו את הממצאים לממשל האמריקאי • בעקבות הגילויים החליטו החברות להקדים את המעבר לשיטות הצפנה מתקדמות עד המחצית הראשונה של 2027 • הסוכנות לביטחון לאומי הזהירה כי התגליות מהוות \"איום משמעותי\" על מידע רגיש",
+   "link": "https://www.globes.co.il/news/article.aspx?did=1001566361#utm_source=RSS",
+   "source": "גלובס",
+   "lang": "he",
+   "image": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1669641369/direct/shutterstock_1074308081_mlag0k.jpg",
+   "published": "2026-12-05T20:12:00+00:00",
+   "quiet": false,
+   "also": [],
+   "feeds": [
+    "economy:0"
+   ],
+   "important": false,
+   "multi": 1,
+   "ai_summary": "חברות הבינה המלאכותית אנתרופיק ו-OpenAI חשפו חולשות במערכות ההצפנה המגינות על האינטרנט.",
+   "score": 5,
+   "top": 1,
+   "first_seen": "2026-12-05T22:07:01+00:00"
+  },
+  {
+   "id": "10558fc9c6c5",
+   "tab": "health",
+   "feed": "health:0",
+   "title": "כשעוד פחדו לחבק: איידס על המסך ומחוץ לו",
+   "summary": "בשיא המגפה בשנות ה-80, אבחנה של HIV נתפסה כגזר דין מוות. היום אנשים מזדקנים עם הנגיף, אבל רבים עדיין חוששים לספר שהם חיים איתו. לרגל יום האיידס הבינלאומי חזרנו לסרטים ולסדרות שליוו את השינוי הזה ולפרופ' איציק לוי שראה אותו במציאות בחיי מטופליו",
+   "link": "https://www.ynet.co.il/health/article/hyinugskml",
+   "source": "ynet בריאות",
+   "lang": "he",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/07/08/Hk5e52o7Gx/Hk5e52o7Gx_0_321_3000_1689_0_medium.jpg",
+   "published": "2026-12-05T21:37:05+00:00",
+   "quiet": false,
+   "also": [],
+   "feeds": [
+    "health:0"
+   ],
+   "important": false,
+   "multi": 1,
+   "ai_summary": "לרגל יום האיידס הבינלאומי, סקירה של השינוי ביחס לנגיף ה-HIV בקולנוע ובטלוויזיה לאורך השנים.",
+   "score": 3,
+   "first_seen": "2026-12-05T22:07:01+00:00"
+  },
+  {
+   "id": "f6534802cc64",
+   "tab": "health",
+   "feed": "health:1",
+   "title": "כאוס בנצרת: ירי ברחובות ופיצוץ מכונית על הכביש - 20 נעצרו",
+   "summary": "המשטרה עצרה הערב (שבת) 20 חשודים במעורבות באירועי אלימות, בפשיטה על מתחמים של כנופיות וארגוני פשיעה בנצרת. הפשיטה החלה לאחר שנשמעו צרורות ירי בעיר, שעות אחרי ה ירי לעבר מכונית במנהרת אכסאל הסמוכה. בעקבות הירי בנצרת קיים מפקד מחוז הצפון, ניצב מאיר אליהו , הערכת מצב בזירה והורה לתגבר את הכוחות בעיר ולמקד את הפעילות נגד כנופיות וארגוני פשיעה. עשרות שוטרים, לוחמי מג״ב ויס״מ ובלשים פשטו על כמה מתחמים ב",
+   "link": "https://www.walla.co.il/news/israel/383964650",
+   "source": "וואלה בריאות",
+   "lang": "he",
+   "image": "https://image-resizer-walla.walla.cloud/image/2026/12/1/images/1796484944084_walla-media-picture_1500x1396.webp",
+   "published": "2026-12-05T15:38:04+00:00",
+   "quiet": false,
+   "also": [],
+   "feeds": [
+    "health:1"
+   ],
+   "important": false,
+   "multi": 1,
+   "ai_summary": "המשטרה עצרה 20 חשודים באלימות ובירי בנצרת בעקבות פשיטה על מתחמי פשיעה בעיר.",
+   "score": 4,
+   "top": 5,
+   "first_seen": "2026-12-05T22:07:01+00:00",
+   "image_tried": true
+  },
+  {
+   "id": "6da49996e9dd",
+   "tab": "health",
+   "feed": "health:1",
+   "title": "החורף הגשום ביותר בפתיחת העונה זה 35 שנה בחלקים בארץ; החרמון ייפתח מחר | התחזית",
+   "summary": "השבוע ייפתח במזג אוויר חורפי וסוער, עם גשמים, סופות רעמים, רוחות חזקות והצפות במישור החוף. על פי תחזית השירות המטאורולוגי שפורסמה היום (שבת), הטמפרטורות יוסיפו לרדת בהדרגה במהלך השבוע, ובימים שלישי ורביעי ייתכן שלג קל גם בצפון רמת הגולן. הערב והלילה גשם לפרקים, מלווה בסופות רעמים יחידות, יוסיף לרדת בצפון הארץ ובמרכזה. צפויות הצפות מקומיות לאורך מישור החוף, בדגש על מישור החוף הדרומי. לאורך החוף ינש",
+   "link": "https://www.walla.co.il/news/israel/383964646",
+   "source": "וואלה בריאות",
+   "lang": "he",
+   "image": "https://image-resizer-walla.walla.cloud/image/2026/12/1/images/1796191778611_walla-media-picture_1599x976.webp",
+   "published": "2026-12-05T15:29:32+00:00",
+   "quiet": false,
+   "also": [],
+   "feeds": [
+    "health:1"
+   ],
+   "important": false,
+   "multi": 1,
+   "ai_summary": "תחזית למזג אוויר חורפי וסוער השבוע עם ירידה בטמפרטורות, גשמים ופתיחת אתר החרמון.",
+   "score": 4,
+   "first_seen": "2026-12-05T22:07:01+00:00",
+   "image_tried": true
+  },
+  {
+   "id": "ed3e67b42a63",
+   "tab": "culture",
+   "feed": "culture:0",
+   "title": "67 שנים לאחר מותה: טראמפ העניק חנינה לבילי הולידיי",
+   "summary": "זמרת הג'אז האגדית, שהורשעה בעבירות סמים וריצתה שנת מאסר, היא אחת מעשרות בני אדם שזכו כעת לחנינה מידי נשיא ארצות הברית דונלד טראמפ. במשך השנים טענו חוקרים וביוגרפים כי הולידיי, ששיר המחאה שלה Strange Fruit הפך לסמל המאבק בגזענות, נרדפה בידי הרשויות גם בשל פעילותה האמנותית",
+   "link": "https://www.ynet.co.il/entertainment/article/s1kv5211gqx",
+   "source": "ynet תרבות",
+   "lang": "he",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2020/09/06/BybRvWGNP/BybRvWGNP_0_459_2243_1263_0_medium.jpg",
+   "published": "2026-12-05T16:37:28+00:00",
+   "quiet": false,
+   "also": [],
+   "feeds": [
+    "culture:0"
+   ],
+   "important": false,
+   "multi": 1,
+   "ai_summary": "נשיא ארה״ב דונלד טראמפ העניק חנינה נשיאותית לזמרת הג׳אז המנוחה בילי הולידיי, שהורשעה בעבר בעבירות סמים.",
+   "score": 3,
+   "first_seen": "2026-12-05T22:07:01+00:00"
+  },
+  {
+   "id": "f26262ead5b8",
+   "tab": "sports",
+   "feed": "sports:0",
+   "title": "על הנפלאות: ברצלונה הביסה 1:4 את סלטה ויגו",
+   "summary": "גאבי, גורדון וראפיניה (צמד) חגגו בקאמפ נואו, כשסוודברג רק צימק. החבורה של פליק פתחה פער זמני של תשע נקודות מריאל מדריד. אוריין גורן לא שותף",
+   "link": "https://livegame.ynet.co.il/games/540799",
+   "source": "ynet ספורט",
+   "lang": "he",
+   "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/05/one1902426/one1902426_0_0_800_444_0_medium.jpg",
+   "published": "2026-12-05T20:05:29+00:00",
+   "quiet": false,
+   "also": [
+    "וואלה ספורט"
+   ],
+   "feeds": [
+    "sports:0",
+    "sports:1"
+   ],
+   "important": false,
+   "multi": 2,
+   "ai_summary": "ברצלונה הביסה 1:4 את סלטה ויגו והגדילה זמנית את הפער בפסגת הליגה הספרדית.",
+   "score": 2,
+   "first_seen": "2026-12-05T22:07:01+00:00"
+  },
+  {
+   "id": "f6db47b9e0ad",
+   "tab": "sports",
+   "feed": "sports:2",
+   "title": "מחכים לדני: וומבי והספרס בחצי גמר גביע ה-NBA",
+   "summary": "סן אנטוניו גברה 122:129 על דאלאס והבטיחה את מקומם בארבע הגדולות, עם 40 נקודות של הכוכב הצרפתי שלה. הישראלי וחבריו ינסו להצטרף אליהם בחצי הגמר, כשיפגשו הלילה (בין שבת לראשון) את ממפיס. אטלנטה הדיחה את ...",
+   "link": "https://www.msn.com/he-il/news/other/%D7%9E%D7%97%D7%9B%D7%99%D7%9D-%D7%9C%D7%93%D7%A0%D7%99-%D7%95%D7%95%D7%9E%D7%91%D7%99-%D7%95%D7%94%D7%A1%D7%A4%D7%A8%D7%A1-%D7%91%D7%97%D7%A6%D7%99-%D7%92%D7%9E%D7%A8-%D7%92%D7%91%D7%99%D7%A2-%D7%94-nba/ar-AA2iUoLu",
+   "source": "ynet on MSN",
+   "lang": "en",
+   "image": "https://www.bing.com/th?id=ONUT.K9ZpT47hXkwYGQVtpagjQA&pid=News&w=700&h=394&c=7",
+   "published": "2026-12-04T22:09:49+00:00",
+   "quiet": false,
+   "also": [
+    "ynet ספורט"
+   ],
+   "feeds": [
+    "sports:2",
+    "sports:0"
+   ],
+   "important": false,
+   "multi": 2,
+   "ai_summary": "סן אנטוניו העפילה לחצי גמר גביע ה-NBA לאחר ניצחון על דאלאס, לקראת משחקו של דני אבדיה.",
+   "score": 2,
+   "first_seen": "2026-12-05T22:07:01+00:00"
+  },
+  {
    "id": "cab72b88b313",
    "tab": "israel",
    "feed": "israel:1",
@@ -76,7 +692,6 @@
    "multi": 2,
    "ai_summary": "מטוס קרב אמריקני מסוג F-16 התרסק סמוך למצר הורמוז, הטייס חולץ ונבדק חשד לפגיעת אש אויב.",
    "score": 4,
-   "top": 3,
    "first_seen": "2026-12-05T12:55:52+00:00"
   },
   {
@@ -253,7 +868,6 @@
    "multi": 1,
    "ai_summary": "כוחות צה״ל פועלים בשטח סוריה לזיהוי ששת החמושים שחוסלו לאחר שניסו לחדור לשטח ישראל.",
    "score": 4,
-   "top": 4,
    "first_seen": "2026-12-05T12:55:52+00:00"
   },
   {
@@ -325,7 +939,6 @@
    "multi": 3,
    "ai_summary": "חמישה בני אדם נהרגו בפיצוץ שאירע במרכז הראשי למחקר נשק גרעיני ברוסיה.",
    "score": 4,
-   "top": 5,
    "first_seen": "2026-12-05T12:55:52+00:00"
   },
   {
@@ -377,7 +990,6 @@
    "ai_summary": "לפחות 26 בני אדם נספו בשריפה קטלנית שפרצה בתוך מנהרת כביש מהיר בדרום סין.",
    "score": 5,
    "important_reason": "ai",
-   "top": 1,
    "first_seen": "2026-12-05T12:55:52+00:00"
   },
   {
@@ -393,7 +1005,8 @@
    "published": "2026-12-04T00:01:00+00:00",
    "quiet": false,
    "also": [
-    "BBC"
+    "BBC",
+    "The Guardian"
    ],
    "feeds": [
     "world:4",
@@ -493,7 +1106,6 @@
    "ai_summary": "לפחות 26 בני אדם נספו ועשרה נפצעו בשריפת משאית שגרמה לעשן כבד במנהרה במחוז פוג׳יין בסין.",
    "score": 4,
    "important_reason": "ai",
-   "top": 2,
    "first_seen": "2026-12-05T12:55:52+00:00",
    "image_tried": true
   },
@@ -531,7 +1143,9 @@
    "image": "https://www.bing.com/th?id=ONUT.B7UA1PfthFyGS8FbwCzHew&pid=News&w=700&h=394&c=7",
    "published": "2026-12-04T23:27:00+00:00",
    "quiet": false,
-   "also": [],
+   "also": [
+    "ynet on MSN"
+   ],
    "feeds": [
     "trump:4"
    ],
@@ -2067,7 +2681,10 @@
    "image": "",
    "published": "2026-12-04T19:23:20+00:00",
    "quiet": false,
-   "also": [],
+   "also": [
+    "AOL.com",
+    "Anime Superhero News"
+   ],
    "feeds": [
     "weird:2"
    ],
@@ -4250,7 +4867,8 @@
    "published": "2026-12-03T12:55:10+00:00",
    "quiet": false,
    "also": [
-    "Modern Ghana"
+    "Modern Ghana",
+    "KVNU News Talk"
    ],
    "feeds": [
     "weird:2"
@@ -5582,7 +6200,8 @@
    "published": "2026-12-02T11:28:59+00:00",
    "quiet": false,
    "also": [
-    "ESA"
+    "ESA",
+    "Phys.org"
    ],
    "feeds": [
     "weird:2"
@@ -5726,7 +6345,7 @@
    "name": "כאן חדשות",
    "ok": true,
    "via": "google",
-   "count": 98,
+   "count": 99,
    "error": null
   },
   {
@@ -5742,7 +6361,7 @@
    "name": "BBC",
    "ok": true,
    "via": "rss",
-   "count": 28,
+   "count": 24,
    "error": null
   },
   {
@@ -5790,14 +6409,6 @@
    "name": "Bing News",
    "ok": true,
    "via": "bing",
-   "count": 12,
-   "error": null
-  },
-  {
-   "tab": "trump",
-   "name": "Bing News",
-   "ok": true,
-   "via": "bing",
    "count": 10,
    "error": null
   },
@@ -5806,7 +6417,7 @@
    "name": "Bing News",
    "ok": true,
    "via": "bing",
-   "count": 12,
+   "count": 11,
    "error": null
   },
   {
@@ -5815,6 +6426,14 @@
    "ok": true,
    "via": "bing",
    "count": 11,
+   "error": null
+  },
+  {
+   "tab": "trump",
+   "name": "Bing News",
+   "ok": true,
+   "via": "bing",
+   "count": 12,
    "error": null
   },
   {
@@ -5894,7 +6513,7 @@
    "name": "Bing News",
    "ok": true,
    "via": "bing",
-   "count": 11,
+   "count": 10,
    "error": null
   },
   {
@@ -5918,7 +6537,7 @@
    "name": "Bing News",
    "ok": true,
    "via": "bing",
-   "count": 11,
+   "count": 12,
    "error": null
   },
   {
@@ -5966,15 +6585,15 @@
    "name": "Bing News",
    "ok": true,
    "via": "bing",
-   "count": 8,
+   "count": 7,
    "error": null
   },
   {
    "tab": "weird",
    "name": "Bing News",
    "ok": true,
-   "via": "google",
-   "count": 13,
+   "via": "bing",
+   "count": 1,
    "error": null
   },
   {
@@ -5990,7 +6609,7 @@
    "name": "Bing News",
    "ok": true,
    "via": "google",
-   "count": 39,
+   "count": 33,
    "error": null
   },
   {
@@ -6020,65 +6639,67 @@
  ],
  "ai": {
   "used": true,
-  "model": "gemini-flash-latest",
-  "skipped_models": [],
+  "model": "gemini-3.6-flash",
+  "skipped_models": [
+   "gemini-flash-latest: ModelUnavailable"
+  ],
   "batches": 4,
   "failed_batches": 0,
   "removed": 43,
   "rescued": 0,
-  "summarized": 76,
+  "summarized": 64,
   "reason": null,
   "removed_titles": [
-   "טראמפ מינה את השגריר באו\"ם לדובר הבית הלבן: \"אין ספק שיהיה מצוין\"",
-   "בין עריפת ראשים לגז חנקן: כך מוציאים להורג בעולם - ומה צפוי בישראל",
-   "גבר בן 48 נפצע באורח בינוני באירוע אלימות בירושלים",
-   "דחיית התקיפה באיראן תשפר את הסיכויים להצלחתה",
-   "השר להפצת שנאה",
-   "עונה 4, פרק 2: מוזיקה כשפת הרגשות",
-   "Trump names Mike Waltz as White House press secretary",
-   "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
-   "Trump champions tech CEOs a day after Jensen Huang’s crushing Senate grilling",
+   "סיעת ביחד צפויה להתמזג עם ישר! של איזנקוט",
+   "דיונים אינטנסיביים אצל איזנקוט: שוקל להכריז \"עלה בידי\" היום או מחר - לפני תום המנדט",
+   "איזנקוט ופורשי \"ביחד\" סיכמו: לירן אבישר בן חורין תהיה שרת האוצר",
+   "ותודה לציבור הערבי",
+   "האג פינת עזה",
+   "יהודה ושומרון תחילה",
+   "רבותיי, מדובר בקריסת מערכות",
+   "הרב דב לנדו והרב משה הלל הירש נפגשים כעת",
+   "הסתיימו הפגישות עם הרבנים הליטאים על מתווה הגיוס",
+   "איזנקוט ולפיד נפגשו לשיחת עדכון, יעקב אשר ביקר את הרב לנדו",
+   "איזנקוט ולפיד נפגשו הערב",
+   "איזנקוט ביקר את לפיד \"לצורך עדכונים וסנכרון\" ושב לדן אכדיה",
+   "אשר ופינדרוס סיימו את ההתייעצות עם הרב הירש ועושים את דרכם לרב לנדו",
+   "תמה פגישת יעקב אשר ויצחק פינדרוס אצל הרב הירש",
+   "הישיבה החשאית בחצר של הווילה: נפתלי בנט מודה לראשונה - \"שגיתי\"",
+   "מתווה הגיוס מתעכב - אבל המכשול הגדול אינו אצל הרבנים",
+   "Trump picks Mike Waltz as next White House press secretary",
    "Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown",
-   "Trump posthumously pardons boxing legend Joe Louis over tax debt",
-   "‘My world flipped upside down’: Shannon Abloh on husband Virgil’s legacy and life without him",
-   "Trump signs executive order renaming national forest and mountain peak after John Wayne",
-   "הדובר החדש: השגריר של טראמפ שוב משנה תפקיד",
+   "נשיא סוריה נגד נתניהו: \"מדיניות עוינת כלפי כל העולם\"",
+   "BREAKING: Trump Announces New White House Press Secretary",
+   "Trump signs orders renaming California forest, peak after John Wayne airport dispute",
    "Trump says U.N. ambassador Michael Waltz to be press secretary",
-   "Trump announces new press secretary in late night post",
+   "Trump Enters John Wayne Naming Fight With Executive Order",
+   "Trump fires back at James Carville over profanity-laced podcast attack, resignation prediction",
+   "List of places Donald Trump wants to name after John Wayne",
+   "הדובר החדש: השגריר של טראמפ שוב משנה תפקיד",
    "Trump Announces He Might Remove U.N. Ambassador: ‘We May Be Making a Change’",
+   "Trump reacts to Nvidia CEO Jensen Huang’s Senate testimony, says he saw ‘nothing criminal’",
    "טראמפ מינה את שגריר ארה\"ב באו\"ם מייק וולץ לדובר הבית הלבן",
-   "מאות תשובות של \"לא יודע\" ו\"לא זוכר\": הלחץ על מנכ\"ל אנבידיה גובר, טראמפ מגונן עליו",
    "Trump says he’d ‘rather not focus on’ Epstein files as he reviews bill seeking their release",
    "Donald Trump says 'I refuse to be the late, great, President Herbert Hoover' in lengthy Truth Social post warning of mar",
    "No, Donald Trump did not post about Warren Buffett death, post is fake",
+   "Trump won't say whether he will sign or veto second Epstein files bill",
    "Trump says it's ‘insulting’ that Senate panel voted to authorize subpoena for Lutnick",
-   "Trump says will look at Epstein bill, has not come to his desk yet",
-   "Blumenthal, Raskin ask Trump to rescind exec. order they call ‘mob-boss’ tactic",
-   "Lawmakers argue executive order on contractors runs afoul of laws protecting congressional probes",
-   "Rep. Raskin warns Trump’s order to federal contractors is ‘criminal witness intimidation’",
+   "המומחה שבטוח - הסיוע האמריקאי לא הולך לשום מקום: \"יש להם אינטרס\"",
    "מחיר כפול: בנט חיסל לעצמו את הקריירה - ופגע בכיס של האזרחים",
-   "Got $10,000? 2 Unstoppable Growth Stocks Building the Artificial Intelligence (AI) Memory Supercycle.",
-   "2 Artificial Intelligence (AI) Chip Stocks to Buy Hand Over Fist Before 2027",
-   "היא חזרה לשידור בוכה: הצופים שחשפו את הסוד של אחוזת האונליפאנס",
-   "Wildlife charity launches winter bird appeal",
-   "Volunteers plant hundreds of wildflowers for bees",
    "Reform deputy calls for transparency after zoo award",
-   "טרגדיה באשקלון: האישה נפטרה ממחלה סופנית, בעקבות כך בעלה שם קץ לחייו",
-   "\"שימוש בזוי בקודשי ישראל\": דגן נגד הפורעים בחווארה",
-   "אז בואו לאמת / שלמה ארצי",
+   "מהייטק וביטחון ועד הסכמי אברהם: הג'רוזלם פוסט יקיים את הכנס הבינלאומי במיאמי",
+   "Bizarre study makes Michelangelo’s David look “gay” and then people say he looks “gay”",
+   "Celebrities With Bizarre Hygiene Habits For Filming Days",
    "Matt Damon & Anne Hathaway coming for Event in Nyc for Movie Premiere♥️😍 #mattdamon #annehathaway",
    "Prince William once gave Princess Kate a bizarre gift when they started dating",
-   "Wild horror film ruining Xmas for everyone",
-   "WBNS-TV Events - The Holiday Workshop - Kid's Holiday Event at LEGOLAND Discovery Center Columbus",
-   "Woman Takes Big Bite Out Of Her Raising Cane’s Chicken Sandwich. Yuck, Why Is It Green?",
-   "חי בספורט1: צ'לסי - ליברפול 0:1 (מחצית 1)"
+   "Wild horror film ruining Xmas for everyone"
   ]
  },
  "stats": {
-  "fetched": 1028,
-  "too_old": 254,
-  "blocked": 18,
-  "allow_matched": 20,
-  "images_filled": 5
+  "fetched": 1005,
+  "too_old": 274,
+  "blocked": 22,
+  "allow_matched": 18,
+  "images_filled": 3
  }
 }
